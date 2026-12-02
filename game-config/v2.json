@@ -544,11 +544,23 @@
       },
       {
         "version": "3.5",
+        "version_start": "2027-01-13",
+        "version_duration": 42,
+        "second_phase_offset": 9,
         "phase_characters": {
           "1": [
             "Cecilia"
+          ],
+          "2": [
+            "Hugie"
           ]
-        }
+        },
+        "is_version_duration_confirmed": false,
+        "livestream_date": null,
+        "special_phases": []
+      },
+      {
+        "version": "3.6"
       }
     ],
     "has_uid_pattern": true,
