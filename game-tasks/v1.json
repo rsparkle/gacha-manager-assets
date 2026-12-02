@@ -304,7 +304,7 @@
         "reset": {
           "kind": "window",
           "startDate": "2026-10-21",
-          "endDate": null,
+          "endDate": "2027-01-13",
           "startTime": "maintenanceEnd",
           "endTime": "maintenanceStart"
         }
