@@ -269,8 +269,8 @@
         "type": "Endgame",
         "reset": {
           "kind": "interval",
-          "anchor": "2026-02-13",
-          "intervalDays": 14
+          "anchor": "2026-12-02",
+          "intervalDays": 16
         }
       },
       {
