@@ -327,8 +327,9 @@
         "reset": {
           "kind": "window",
           "startDate": "patchStart",
-          "endDate": "patchEnd-1",
-          "startTime": "maintenanceEnd"
+          "endDate": "patchEnd",
+          "startTime": "maintenanceEnd",
+          "endTime": "maintenanceStart"
         }
       },
       {
@@ -369,6 +370,18 @@
           "kind": "window",
           "startDate": "2027-01-01",
           "endDate": "patchEnd-1"
+        }
+      },
+      {
+        "id": "zzz-side-event-5",
+        "label": "Enigma of the Labyrinth: Auction Tycoon",
+        "type": "Event",
+        "reset": {
+          "kind": "window",
+          "startDate": "patchStart",
+          "endDate": "patchEnd",
+          "startTime": "maintenanceEnd",
+          "endTime": "maintenanceStart"
         }
       }
     ]
