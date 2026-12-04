@@ -377,7 +377,7 @@
       "week_start_rule": false,
       "distance": -3,
       "same_day": false,
-      "confirmed": true
+      "confirmed": false
     },
     "servers": {
       "America": {
@@ -546,7 +546,7 @@
         "version": "3.5",
         "version_start": "2027-01-13",
         "version_duration": 42,
-        "second_phase_offset": 9,
+        "second_phase_offset": 0,
         "phase_characters": {
           "1": [
             "Cecilia"
@@ -589,7 +589,7 @@
       "scope": "server"
     },
     "livestream": {
-      "is_predictable": true,
+      "is_predictable": false,
       "schedule": "hoyo",
       "time": "18:30"
     },
