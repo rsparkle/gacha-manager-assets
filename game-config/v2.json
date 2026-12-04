@@ -7,6 +7,18 @@
     "redemption_codes_url": "https://genshin.hoyoverse.com/en/gift?code={code}",
     "active_codes": [
       {
+        "code": "THEWORLDSHELOVES⁩",
+        "deadline": "2026-12-07T04:00:00.000Z"
+      },
+      {
+        "code": "CRYOARCHONAFS⁩",
+        "deadline": "2026-12-07T04:00:00.000Z"
+      },
+      {
+        "code": "THEHEADMAID",
+        "deadline": "2026-12-07T04:00:00.000Z"
+      },
+      {
         "code": "PJ2KEBRAYSRM",
         "deadline": null
       },
@@ -30,7 +42,7 @@
           ]
         },
         "is_version_duration_confirmed": true,
-        "livestream_date": null,
+        "livestream_date": "2026-06-18",
         "special_phases": []
       },
       {
@@ -60,7 +72,7 @@
           "2": []
         },
         "is_version_duration_confirmed": true,
-        "livestream_date": null,
+        "livestream_date": "2026-09-12",
         "special_phases": []
       },
       {
@@ -101,11 +113,10 @@
         "second_phase_offset": -1,
         "phase_characters": {
           "1": [
-            "Anastasya"
-          ],
-          "2": [
+            "Anastasya",
             "Danica"
-          ]
+          ],
+          "2": []
         },
         "is_version_duration_confirmed": true,
         "livestream_date": null,
@@ -284,7 +295,7 @@
           ]
         },
         "is_version_duration_confirmed": true,
-        "livestream_date": null,
+        "livestream_date": "2026-09-20",
         "special_phases": []
       },
       {
@@ -453,7 +464,7 @@
           ]
         },
         "is_version_duration_confirmed": true,
-        "livestream_date": null,
+        "livestream_date": "2026-06-06",
         "special_phases": []
       },
       {
@@ -671,7 +682,7 @@
           ]
         },
         "is_version_duration_confirmed": true,
-        "livestream_date": null,
+        "livestream_date": "2026-05-23",
         "special_phases": []
       },
       {
@@ -688,7 +699,7 @@
           ]
         },
         "is_version_duration_confirmed": true,
-        "livestream_date": null,
+        "livestream_date": "2026-06-27",
         "special_phases": []
       },
       {
@@ -705,7 +716,7 @@
           ]
         },
         "is_version_duration_confirmed": true,
-        "livestream_date": null,
+        "livestream_date": "2026-08-08",
         "special_phases": []
       },
       {
@@ -913,7 +924,7 @@
           "2": []
         },
         "is_version_duration_confirmed": true,
-        "livestream_date": null,
+        "livestream_date": "2026-07-12",
         "special_phases": []
       },
       {
