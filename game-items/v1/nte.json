@@ -1,0 +1,415 @@
+{
+  "game": "nte",
+  "items": {
+    "1003": {
+      "name": "Sakiri",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1004": {
+      "name": "Lacrimosa",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1008": {
+      "name": "Skia",
+      "rank_type": "4",
+      "item_type": "character"
+    },
+    "1010": {
+      "name": "Nanally",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1019": {
+      "name": "Mint",
+      "rank_type": "4",
+      "item_type": "character"
+    },
+    "1020": {
+      "name": "Haniel",
+      "rank_type": "4",
+      "item_type": "character"
+    },
+    "1021": {
+      "name": "Edgar",
+      "rank_type": "4",
+      "item_type": "character"
+    },
+    "1023": {
+      "name": "Baicang",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1025": {
+      "name": "Hathor",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1033": {
+      "name": "Adler",
+      "rank_type": "4",
+      "item_type": "character"
+    },
+    "1036": {
+      "name": "Zankou",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1039": {
+      "name": "Fadia",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1042": {
+      "name": "Blackbird",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1046": {
+      "name": "Zero",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1051": {
+      "name": "Zero",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1052": {
+      "name": "Hotori",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1054": {
+      "name": "Daffodill",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1055": {
+      "name": "Jiuyuan",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1056": {
+      "name": "Lacrimosa",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1057": {
+      "name": "Akane Rin",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1070": {
+      "name": "Aurelia",
+      "rank_type": "4",
+      "item_type": "character"
+    },
+    "1071": {
+      "name": "Chaos",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1072": {
+      "name": "Linko",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1073": {
+      "name": "Chiz",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1074": {
+      "name": "Exe",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1075": {
+      "name": "Iroi",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1076": {
+      "name": "Shinku",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1090": {
+      "name": "Elyms",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "1091": {
+      "name": "Lacrimosa",
+      "rank_type": "5",
+      "item_type": "character"
+    },
+    "fork_appliance": {
+      "name": "\"Real Music\"",
+      "rank_type": "3",
+      "item_type": "arc"
+    },
+    "fork_Arachne": {
+      "name": "Eternal Waltz",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_BitGame": {
+      "name": "Blow up the Crowd",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_BitterCake": {
+      "name": "The Good, The Bad, The Bitter",
+      "rank_type": "4",
+      "item_type": "arc"
+    },
+    "fork_BlackBook": {
+      "name": "Youthful Fantasy",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_BlastCandy": {
+      "name": "Fluff of Fearlessness",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_bopu": {
+      "name": "Cosmos Daze, Wild Reverie",
+      "rank_type": "4",
+      "item_type": "arc"
+    },
+    "fork_BoxingCandy": {
+      "name": "Fluff of Fortitude",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_Butterfly": {
+      "name": "Reality Refuge",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_Castle": {
+      "name": "Call of the Twisted City",
+      "rank_type": "4",
+      "item_type": "arc"
+    },
+    "fork_Crowbar": {
+      "name": "Time Bandit",
+      "rank_type": "4",
+      "item_type": "arc"
+    },
+    "fork_DemonBlade": {
+      "name": "Ravenous Blade",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_Door": {
+      "name": "The Wrong Gate",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_dustbin": {
+      "name": "Dangerous Game",
+      "rank_type": "3",
+      "item_type": "arc"
+    },
+    "fork_elyms": {
+      "name": "Echoes on Hold",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_exe": {
+      "name": "Dotted Horizon",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_GoldRecord": {
+      "name": "Voice of the Voyager",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_GoldWool": {
+      "name": "What's Desired",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_jiaojuan": {
+      "name": "Shiny Days",
+      "rank_type": "4",
+      "item_type": "arc"
+    },
+    "fork_jingmotingyuan": {
+      "name": "Camellia Society",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_Kite": {
+      "name": "Watch Your Heads!",
+      "rank_type": "4",
+      "item_type": "arc"
+    },
+    "fork_KnightCandy": {
+      "name": "Fluff of Ferocity",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_koinobori": {
+      "name": "A Time Will Come",
+      "rank_type": "4",
+      "item_type": "arc"
+    },
+    "fork_lingganzhongjiezhe": {
+      "name": "Mind Royale",
+      "rank_type": "4",
+      "item_type": "arc"
+    },
+    "fork_LunarPhase": {
+      "name": "Blushing Mirage",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_mamen": {
+      "name": "Contemplative Cat",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_mofeikesi": {
+      "name": "Good Boy's Grand Adventure",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_moon": {
+      "name": "Stellar Veil",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_MotorCandy": {
+      "name": "Fluff of Fleetness",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_Nakupeda": {
+      "name": "Your Happiness is Priceless",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_NestBird": {
+      "name": "Tears Beneath the Mask",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_nonos": {
+      "name": "First Step to Success",
+      "rank_type": "3",
+      "item_type": "arc"
+    },
+    "fork_oulaquantao": {
+      "name": "Oraora!",
+      "rank_type": "4",
+      "item_type": "arc"
+    },
+    "fork_PaperPlane": {
+      "name": "Clear Skies",
+      "rank_type": "4",
+      "item_type": "arc"
+    },
+    "fork_PoliceRat": {
+      "name": "Hethereau's Keeper",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_prism": {
+      "name": "Far Side of the Moon",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_Prokaryon": {
+      "name": "Us.",
+      "rank_type": "3",
+      "item_type": "arc"
+    },
+    "fork_rishi": {
+      "name": "Day Off",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_Rose": {
+      "name": "The Last Rose",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_snowman": {
+      "name": "The Fools' Spring",
+      "rank_type": "4",
+      "item_type": "arc"
+    },
+    "fork_spider": {
+      "name": "Failing You, Heavy in My Heart",
+      "rank_type": "4",
+      "item_type": "arc"
+    },
+    "fork_ThiefCandy": {
+      "name": "Fluff of Finesse",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_TigerTally": {
+      "name": "Ready-Ready",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_Time": {
+      "name": "Marching Beyond Time",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_tuansanlang": {
+      "name": "The Great Thief",
+      "rank_type": "4",
+      "item_type": "arc"
+    },
+    "fork_twinbirds": {
+      "name": "Crime and Punishment",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_vine": {
+      "name": "Be Happy",
+      "rank_type": "3",
+      "item_type": "arc"
+    },
+    "fork_Whale": {
+      "name": "Song of the Whale",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_worldrain": {
+      "name": "The Rain That Shook the World",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_wuhuakuang": {
+      "name": "The Forgotten",
+      "rank_type": "4",
+      "item_type": "arc"
+    },
+    "fork_wushoutieyu": {
+      "name": "Raging Flames",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_yaodao": {
+      "name": "Drawn Blade",
+      "rank_type": "4",
+      "item_type": "arc"
+    },
+    "fork_yuren": {
+      "name": "Umbrella",
+      "rank_type": "4",
+      "item_type": "arc"
+    }
+  }
+}

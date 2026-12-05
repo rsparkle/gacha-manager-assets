@@ -1,0 +1,1905 @@
+{
+  "game": "gi",
+  "items": {
+    "11101": {
+      "name": "Dull Blade",
+      "rank_type": "1",
+      "item_type": "Weapon"
+    },
+    "11201": {
+      "name": "Silver Sword",
+      "rank_type": "2",
+      "item_type": "Weapon"
+    },
+    "11301": {
+      "name": "Cool Steel",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "11302": {
+      "name": "Harbinger of Dawn",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "11303": {
+      "name": "Traveler's Handy Sword",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "11304": {
+      "name": "Dark Iron Sword",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "11305": {
+      "name": "Fillet Blade",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "11306": {
+      "name": "Skyrider Sword",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "11401": {
+      "name": "Favonius Sword",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11402": {
+      "name": "The Flute",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11403": {
+      "name": "Sacrificial Sword",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11404": {
+      "name": "Royal Longsword",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11405": {
+      "name": "Lion's Roar",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11406": {
+      "name": "Prototype Rancour",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11407": {
+      "name": "Iron Sting",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11408": {
+      "name": "Blackcliff Longsword",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11409": {
+      "name": "The Black Sword",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11410": {
+      "name": "The Alley Flash",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11412": {
+      "name": "Sword of Descension",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11413": {
+      "name": "Festering Desire",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11414": {
+      "name": "Amenoma Kageuchi",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11415": {
+      "name": "Cinnabar Spindle",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11416": {
+      "name": "Kagotsurube Isshin",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11417": {
+      "name": "Sapwood Blade",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11418": {
+      "name": "Xiphos' Moonlight",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11422": {
+      "name": "Toukabou Shigure",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11424": {
+      "name": "Wolf-Fang",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11425": {
+      "name": "Finale of the Deep",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11426": {
+      "name": "Fleuve Cendre Ferryman",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11427": {
+      "name": "The Dockhand's Assistant",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11428": {
+      "name": "Sword of Narzissenkreuz",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11430": {
+      "name": "Sturdy Bone",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11431": {
+      "name": "Flute of Ezpitzal",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11432": {
+      "name": "Calamity of Eshu",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11433": {
+      "name": "Serenity's Call",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11434": {
+      "name": "Moonweaver's Dawn",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11435": {
+      "name": "Heretic's Molten Blade",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11436": {
+      "name": "Emberwell",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11437": {
+      "name": "New Bough",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11438": {
+      "name": "Silver Light",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "11501": {
+      "name": "Aquila Favonia",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11502": {
+      "name": "Skyward Blade",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11503": {
+      "name": "Freedom-Sworn",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11504": {
+      "name": "Summit Shaper",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11505": {
+      "name": "Primordial Jade Cutter",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11509": {
+      "name": "Mistsplitter Reforged",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11510": {
+      "name": "Haran Geppaku Futsu",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11511": {
+      "name": "Key of Khaj-Nisut",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11512": {
+      "name": "Light of Foliar Incision",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11513": {
+      "name": "Splendor of Tranquil Waters",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11514": {
+      "name": "Uraku Misugiri",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11515": {
+      "name": "Absolution",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11516": {
+      "name": "Peak Patrol Song",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11517": {
+      "name": "Azurelight",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11518": {
+      "name": "Athame Artis",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11519": {
+      "name": "Lightbearing Moonshard",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11520": {
+      "name": "Whitelake Frostfeather",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11521": {
+      "name": "Exaiphanes Blade",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "11522": {
+      "name": "Beyond the Chrysalis",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "12101": {
+      "name": "Waster Greatsword",
+      "rank_type": "1",
+      "item_type": "Weapon"
+    },
+    "12201": {
+      "name": "Old Merc's Pal",
+      "rank_type": "2",
+      "item_type": "Weapon"
+    },
+    "12301": {
+      "name": "Ferrous Shadow",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "12302": {
+      "name": "Bloodtainted Greatsword",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "12303": {
+      "name": "White Iron Greatsword",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "12305": {
+      "name": "Debate Club",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "12306": {
+      "name": "Skyrider Greatsword",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "12401": {
+      "name": "Favonius Greatsword",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12402": {
+      "name": "The Bell",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12403": {
+      "name": "Sacrificial Greatsword",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12404": {
+      "name": "Royal Greatsword",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12405": {
+      "name": "Rainslasher",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12406": {
+      "name": "Prototype Archaic",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12407": {
+      "name": "Whiteblind",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12408": {
+      "name": "Blackcliff Slasher",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12409": {
+      "name": "Serpent Spine",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12410": {
+      "name": "Lithic Blade",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12411": {
+      "name": "Snow-Tombed Starsilver",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12412": {
+      "name": "Luxurious Sea-Lord",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12414": {
+      "name": "Katsuragikiri Nagamasa",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12415": {
+      "name": "Makhaira Aquamarine",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12416": {
+      "name": "Akuoumaru",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12417": {
+      "name": "Forest Regalia",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12418": {
+      "name": "Mailed Flower",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12424": {
+      "name": "Talking Stick",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12425": {
+      "name": "Tidal Shadow",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12426": {
+      "name": "\"Ultimate Overlord's Mega Magic Sword\"",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12427": {
+      "name": "Portable Power Saw",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12430": {
+      "name": "Fruitful Hook",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12431": {
+      "name": "Earth Shaker",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12432": {
+      "name": "Flame-Forged Insight",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12433": {
+      "name": "Master Key",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12435": {
+      "name": "Forged by the Golden Melody",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12436": {
+      "name": "Blade of Atonement",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "12501": {
+      "name": "Skyward Pride",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "12502": {
+      "name": "Wolf's Gravestone",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "12503": {
+      "name": "Song of Broken Pines",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "12504": {
+      "name": "The Unforged",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "12505": {
+      "name": "Primordial Jade Greatsword",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "12510": {
+      "name": "Redhorn Stonethresher",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "12511": {
+      "name": "Beacon of the Reed Sea",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "12512": {
+      "name": "Verdict",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "12513": {
+      "name": "Fang of the Mountain King",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "12514": {
+      "name": "A Thousand Blazing Suns",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "12515": {
+      "name": "Gest of the Mighty Wolf",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "12516": {
+      "name": "A Teaspoon of Transcendence",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "13101": {
+      "name": "Beginner's Protector",
+      "rank_type": "1",
+      "item_type": "Weapon"
+    },
+    "13201": {
+      "name": "Iron Point",
+      "rank_type": "2",
+      "item_type": "Weapon"
+    },
+    "13301": {
+      "name": "White Tassel",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "13302": {
+      "name": "Halberd",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "13303": {
+      "name": "Black Tassel",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "13401": {
+      "name": "Dragon's Bane",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13402": {
+      "name": "Prototype Starglitter",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13403": {
+      "name": "Crescent Pike",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13404": {
+      "name": "Blackcliff Pole",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13405": {
+      "name": "Deathmatch",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13406": {
+      "name": "Lithic Spear",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13407": {
+      "name": "Favonius Lance",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13408": {
+      "name": "Royal Spear",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13409": {
+      "name": "Dragonspine Spear",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13414": {
+      "name": "Kitain Cross Spear",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13415": {
+      "name": "\"The Catch\"",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13416": {
+      "name": "Wavebreaker's Fin",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13417": {
+      "name": "Moonpiercer",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13419": {
+      "name": "Missive Windspear",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13424": {
+      "name": "Ballad of the Fjords",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13425": {
+      "name": "Rightful Reward",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13426": {
+      "name": "Dialogues of the Desert Sages",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13427": {
+      "name": "Prospector's Drill",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13430": {
+      "name": "Mountain-Bracing Bolt",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13431": {
+      "name": "Footprint of the Rainbow",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13432": {
+      "name": "Tamayuratei no Ohanashi",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13433": {
+      "name": "Prospector's Shovel",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13434": {
+      "name": "Sacrificer's Staff",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13435": {
+      "name": "Frostbreath",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13436": {
+      "name": "Song of the Vigil",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "13501": {
+      "name": "Staff of Homa",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "13502": {
+      "name": "Skyward Spine",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "13504": {
+      "name": "Vortex Vanquisher",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "13505": {
+      "name": "Primordial Jade Winged-Spear",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "13507": {
+      "name": "Calamity Queller",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "13509": {
+      "name": "Engulfing Lightning",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "13511": {
+      "name": "Staff of the Scarlet Sands",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "13512": {
+      "name": "Crimson Moon's Semblance",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "13513": {
+      "name": "Lumidouce Elegy",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "13514": {
+      "name": "Symphonist of Scents",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "13515": {
+      "name": "Fractured Halo",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "13516": {
+      "name": "Bloodsoaked Ruins",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "13517": {
+      "name": "Disaster and Remorse",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14101": {
+      "name": "Apprentice's Notes",
+      "rank_type": "1",
+      "item_type": "Weapon"
+    },
+    "14201": {
+      "name": "Pocket Grimoire",
+      "rank_type": "2",
+      "item_type": "Weapon"
+    },
+    "14301": {
+      "name": "Magic Guide",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "14302": {
+      "name": "Thrilling Tales of Dragon Slayers",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "14303": {
+      "name": "Otherworldly Story",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "14304": {
+      "name": "Emerald Orb",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "14305": {
+      "name": "Twin Nephrite",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "14401": {
+      "name": "Favonius Codex",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14402": {
+      "name": "The Widsith",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14403": {
+      "name": "Sacrificial Fragments",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14404": {
+      "name": "Royal Grimoire",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14405": {
+      "name": "Solar Pearl",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14406": {
+      "name": "Prototype Amber",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14407": {
+      "name": "Mappa Mare",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14408": {
+      "name": "Blackcliff Agate",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14409": {
+      "name": "Eye of Perception",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14410": {
+      "name": "Wine and Song",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14412": {
+      "name": "Frostbearer",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14413": {
+      "name": "Dodoco Tales",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14414": {
+      "name": "Hakushin Ring",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14415": {
+      "name": "Oathsworn Eye",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14416": {
+      "name": "Wandering Evenstar",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14417": {
+      "name": "Fruit of Fulfillment",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14424": {
+      "name": "Sacrificial Jade",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14425": {
+      "name": "Flowing Purity",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14426": {
+      "name": "Ballad of the Boundless Blue",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14427": {
+      "name": "Ash-Graven Drinking Horn",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14430": {
+      "name": "Waveriding Whirl",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14431": {
+      "name": "Ring of Yaxche",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14432": {
+      "name": "Etherlight Spindlelute",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14433": {
+      "name": "Blackmarrow Lantern",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14434": {
+      "name": "Dawning Frost",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14435": {
+      "name": "Clash of Kings",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14436": {
+      "name": "Echoes of the Heart",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14437": {
+      "name": "Winter's Heavy Heart",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "14501": {
+      "name": "Skyward Atlas",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14502": {
+      "name": "Lost Prayer to the Sacred Winds",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14504": {
+      "name": "Memory of Dust",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14505": {
+      "name": "Jadefall's Splendor",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14506": {
+      "name": "Everlasting Moonglow",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14509": {
+      "name": "Kagura's Verity",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14511": {
+      "name": "A Thousand Floating Dreams",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14512": {
+      "name": "Tulaytullah's Remembrance",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14513": {
+      "name": "Cashflow Supervision",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14514": {
+      "name": "Tome of the Eternal Flow",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14515": {
+      "name": "Crane's Echoing Call",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14516": {
+      "name": "Surf's Up",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14517": {
+      "name": "Starcaller's Watch",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14518": {
+      "name": "Sunny Morning Sleep-In",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14519": {
+      "name": "Vivid Notions",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14520": {
+      "name": "Nightweaver's Looking Glass",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14521": {
+      "name": "Reliquary of Truth",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14522": {
+      "name": "Nocturne's Curtain Call",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14523": {
+      "name": "Angelos' Heptades",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14524": {
+      "name": "Hymn of the Maelstrom",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "14525": {
+      "name": "Starsealed Edict",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "15101": {
+      "name": "Hunter's Bow",
+      "rank_type": "1",
+      "item_type": "Weapon"
+    },
+    "15201": {
+      "name": "Seasoned Hunter's Bow",
+      "rank_type": "2",
+      "item_type": "Weapon"
+    },
+    "15301": {
+      "name": "Raven Bow",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "15302": {
+      "name": "Sharpshooter's Oath",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "15303": {
+      "name": "Recurve Bow",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "15304": {
+      "name": "Slingshot",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "15305": {
+      "name": "Messenger",
+      "rank_type": "3",
+      "item_type": "Weapon"
+    },
+    "15401": {
+      "name": "Favonius Warbow",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15402": {
+      "name": "The Stringless",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15403": {
+      "name": "Sacrificial Bow",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15404": {
+      "name": "Royal Bow",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15405": {
+      "name": "Rust",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15406": {
+      "name": "Prototype Crescent",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15407": {
+      "name": "Compound Bow",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15408": {
+      "name": "Blackcliff Warbow",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15409": {
+      "name": "The Viridescent Hunt",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15410": {
+      "name": "Alley Hunter",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15411": {
+      "name": "Fading Twilight",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15412": {
+      "name": "Mitternachts Waltz",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15413": {
+      "name": "Windblume Ode",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15414": {
+      "name": "Hamayumi",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15415": {
+      "name": "Predator",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15416": {
+      "name": "Mouun's Moon",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15417": {
+      "name": "King's Squire",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15418": {
+      "name": "End of the Line",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15419": {
+      "name": "Ibis Piercer",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15424": {
+      "name": "Scion of the Blazing Sun",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15425": {
+      "name": "Song of Stillness",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15426": {
+      "name": "Cloudforged",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15427": {
+      "name": "Range Gauge",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15430": {
+      "name": "Flower-Wreathed Feathers",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15431": {
+      "name": "Chain Breaker",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15432": {
+      "name": "Sequence of Solitude",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15433": {
+      "name": "Snare Hook",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15434": {
+      "name": "Rainbow Serpent's Rain Bow",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15435": {
+      "name": "Jade Vista",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15436": {
+      "name": "Covenant of Frost and Snow",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15437": {
+      "name": "Breezeborne Refrain",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
+    "15501": {
+      "name": "Skyward Harp",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "15502": {
+      "name": "Amos' Bow",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "15503": {
+      "name": "Elegy for the End",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "15504": {
+      "name": "Kunwu's Wyrmbane",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "15505": {
+      "name": "Primordial Jade Vista",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "15507": {
+      "name": "Polar Star",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "15508": {
+      "name": "Aqua Simulacra",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "15509": {
+      "name": "Thundering Pulse",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "15511": {
+      "name": "Hunter's Path",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "15512": {
+      "name": "The First Great Magic",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "15513": {
+      "name": "Silvershower Heartstrings",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "15514": {
+      "name": "Astral Vulture's Crimson Plumage",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "15515": {
+      "name": "The Daybreak Chronicles",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "15516": {
+      "name": "Golden Frostbound Oath",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "10000002": {
+      "name": "Kamisato Ayaka",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000003": {
+      "name": "Jean",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000005": {
+      "name": "Traveler",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000006": {
+      "name": "Lisa",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000007": {
+      "name": "Traveler",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000014": {
+      "name": "Barbara",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000015": {
+      "name": "Kaeya",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000016": {
+      "name": "Diluc",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000020": {
+      "name": "Razor",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000021": {
+      "name": "Amber",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000022": {
+      "name": "Venti",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000023": {
+      "name": "Xiangling",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000024": {
+      "name": "Beidou",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000025": {
+      "name": "Xingqiu",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000026": {
+      "name": "Xiao",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000027": {
+      "name": "Ningguang",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000029": {
+      "name": "Klee",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000030": {
+      "name": "Zhongli",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000031": {
+      "name": "Fischl",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000032": {
+      "name": "Bennett",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000033": {
+      "name": "Tartaglia",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000034": {
+      "name": "Noelle",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000035": {
+      "name": "Qiqi",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000036": {
+      "name": "Chongyun",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000037": {
+      "name": "Ganyu",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000038": {
+      "name": "Albedo",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000039": {
+      "name": "Diona",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000041": {
+      "name": "Mona",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000042": {
+      "name": "Keqing",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000043": {
+      "name": "Sucrose",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000044": {
+      "name": "Xinyan",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000045": {
+      "name": "Rosaria",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000046": {
+      "name": "Hu Tao",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000047": {
+      "name": "Kaedehara Kazuha",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000048": {
+      "name": "Yanfei",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000049": {
+      "name": "Yoimiya",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000050": {
+      "name": "Thoma",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000051": {
+      "name": "Eula",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000052": {
+      "name": "Raiden Shogun",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000053": {
+      "name": "Sayu",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000054": {
+      "name": "Sangonomiya Kokomi",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000055": {
+      "name": "Gorou",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000056": {
+      "name": "Kujou Sara",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000057": {
+      "name": "Arataki Itto",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000058": {
+      "name": "Yae Miko",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000059": {
+      "name": "Shikanoin Heizou",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000060": {
+      "name": "Yelan",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000061": {
+      "name": "Kirara",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000062": {
+      "name": "Aloy",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000063": {
+      "name": "Shenhe",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000064": {
+      "name": "Yun Jin",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000065": {
+      "name": "Kuki Shinobu",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000066": {
+      "name": "Kamisato Ayato",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000067": {
+      "name": "Collei",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000068": {
+      "name": "Dori",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000069": {
+      "name": "Tighnari",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000070": {
+      "name": "Nilou",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000071": {
+      "name": "Cyno",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000072": {
+      "name": "Candace",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000073": {
+      "name": "Nahida",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000074": {
+      "name": "Layla",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000075": {
+      "name": "Wanderer",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000076": {
+      "name": "Faruzan",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000077": {
+      "name": "Yaoyao",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000078": {
+      "name": "Alhaitham",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000079": {
+      "name": "Dehya",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000080": {
+      "name": "Mika",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000081": {
+      "name": "Kaveh",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000082": {
+      "name": "Baizhu",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000083": {
+      "name": "Lynette",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000084": {
+      "name": "Lyney",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000085": {
+      "name": "Freminet",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000086": {
+      "name": "Wriothesley",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000087": {
+      "name": "Neuvillette",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000088": {
+      "name": "Charlotte",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000089": {
+      "name": "Furina",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000090": {
+      "name": "Chevreuse",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000091": {
+      "name": "Navia",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000092": {
+      "name": "Gaming",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000093": {
+      "name": "Xianyun",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000094": {
+      "name": "Chiori",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000095": {
+      "name": "Sigewinne",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000096": {
+      "name": "Arlecchino",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000097": {
+      "name": "Sethos",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000098": {
+      "name": "Clorinde",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000099": {
+      "name": "Emilie",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000100": {
+      "name": "Kachina",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000101": {
+      "name": "Kinich",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000102": {
+      "name": "Mualani",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000103": {
+      "name": "Xilonen",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000104": {
+      "name": "Chasca",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000105": {
+      "name": "Ororon",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000106": {
+      "name": "Mavuika",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000107": {
+      "name": "Citlali",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000108": {
+      "name": "Lan Yan",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000109": {
+      "name": "Yumemizuki Mizuki",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000110": {
+      "name": "Iansan",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000111": {
+      "name": "Varesa",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000112": {
+      "name": "Escoffier",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000113": {
+      "name": "Ifa",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000114": {
+      "name": "Skirk",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000115": {
+      "name": "Dahlia",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000116": {
+      "name": "Ineffa",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000119": {
+      "name": "Lauma",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000120": {
+      "name": "Flins",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000121": {
+      "name": "Aino",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000122": {
+      "name": "Nefer",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000123": {
+      "name": "Durin",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000124": {
+      "name": "Jahoda",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000125": {
+      "name": "Columbina",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000126": {
+      "name": "Zibai",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000127": {
+      "name": "Illuga",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000128": {
+      "name": "Varka",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000129": {
+      "name": "Lohen",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000130": {
+      "name": "Linnea",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000131": {
+      "name": "Nicole",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000132": {
+      "name": "Prune",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000133": {
+      "name": "Sandrone",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000136": {
+      "name": "Mitya",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000137": {
+      "name": "Valeriy",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000140": {
+      "name": "Vodyanitsa",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000143": {
+      "name": "Vesna",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "10000148": {
+      "name": "Alyosha",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "10000150": {
+      "name": "Odette",
+      "rank_type": "5",
+      "item_type": "Character"
+    }
+  }
+}

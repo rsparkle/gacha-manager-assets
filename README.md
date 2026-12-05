@@ -1,5 +1,5 @@
 # gacha-manager-assets
-Static assets and configuration files used by [GachaManager](https://github.com/ricardomagid/gacha-manager).
+Static assets and configuration files used by [GachaManager](https://github.com/rsparkle/gacha-manager).
 
 Includes game icons, banners and patch data.
 

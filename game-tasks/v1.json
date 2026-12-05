@@ -90,8 +90,9 @@
         "reset": {
           "kind": "window",
           "startDate": "patchStart",
-          "endDate": "patchEnd",
-          "startTime": "maintenanceEnd"
+          "endDate": "patchEnd-1",
+          "startTime": "maintenanceEnd",
+          "endTime": "14:59@server"
         }
       },
       {
@@ -101,8 +102,9 @@
         "reset": {
           "kind": "window",
           "startDate": "2026-11-04",
-          "endDate": "2027-01-27",
-          "startTime": "maintenanceEnd"
+          "endDate": "2027-01-26",
+          "startTime": "maintenanceEnd",
+          "endTime": "14:59@server"
         }
       },
       {
@@ -112,8 +114,9 @@
         "reset": {
           "kind": "window",
           "startDate": "patchStart",
-          "endDate": "patchEnd",
-          "startTime": "maintenanceEnd"
+          "endDate": "patchEnd-1",
+          "startTime": "maintenanceEnd",
+          "endTime": "14:59@server"
         }
       },
       {
@@ -269,8 +272,8 @@
         "type": "Endgame",
         "reset": {
           "kind": "interval",
-          "anchor": "2026-12-02",
-          "intervalDays": 16
+          "anchor": "2026-02-13",
+          "intervalDays": 14
         }
       },
       {
@@ -470,7 +473,8 @@
         "reset": {
           "kind": "window",
           "startDate": "2026-11-23",
-          "endDate": "patchEnd"
+          "endDate": "patchEnd",
+          "startTime": "dailyReset"
         }
       },
       {
@@ -544,9 +548,10 @@
         "type": "Event",
         "reset": {
           "kind": "window",
-          "startDate": "2026-12-06",
-          "endDate": "patchEnd",
-          "endTime": "maintenanceStart"
+          "startDate": "2026-12-03",
+          "endDate": "secondPhase",
+          "startTime": "00:00@server",
+          "endTime": "10:00@global"
         }
       },
       {

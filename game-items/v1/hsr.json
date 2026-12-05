@@ -1,0 +1,1360 @@
+{
+  "game": "hsr",
+  "items": {
+    "1001": {
+      "name": "March 7th",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1002": {
+      "name": "Dan Heng",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1003": {
+      "name": "Himeko",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1004": {
+      "name": "Welt",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1005": {
+      "name": "Kafka",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1006": {
+      "name": "Silver Wolf",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1008": {
+      "name": "Arlan",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1009": {
+      "name": "Asta",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1013": {
+      "name": "Herta",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1014": {
+      "name": "Saber",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1015": {
+      "name": "Archer",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1101": {
+      "name": "Bronya",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1102": {
+      "name": "Seele",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1103": {
+      "name": "Serval",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1104": {
+      "name": "Gepard",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1105": {
+      "name": "Natasha",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1106": {
+      "name": "Pela",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1107": {
+      "name": "Clara",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1108": {
+      "name": "Sampo",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1109": {
+      "name": "Hook",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1110": {
+      "name": "Lynx",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1111": {
+      "name": "Luka",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1112": {
+      "name": "Topaz & Numby",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1201": {
+      "name": "Qingque",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1202": {
+      "name": "Tingyun",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1203": {
+      "name": "Luocha",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1204": {
+      "name": "Jing Yuan",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1205": {
+      "name": "Blade",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1206": {
+      "name": "Sushang",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1207": {
+      "name": "Yukong",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1208": {
+      "name": "Fu Xuan",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1209": {
+      "name": "Yanqing",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1210": {
+      "name": "Guinaifen",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1211": {
+      "name": "Bailu",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1212": {
+      "name": "Jingliu",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1213": {
+      "name": "Dan Heng • Imbibitor Lunae",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1214": {
+      "name": "Xueyi",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1215": {
+      "name": "Hanya",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1217": {
+      "name": "Huohuo",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1218": {
+      "name": "Jiaoqiu",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1220": {
+      "name": "Feixiao",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1221": {
+      "name": "Yunli",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1222": {
+      "name": "Lingsha",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1223": {
+      "name": "Moze",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1224": {
+      "name": "March 7th",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1225": {
+      "name": "Fugue",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1301": {
+      "name": "Gallagher",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1302": {
+      "name": "Argenti",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1303": {
+      "name": "Ruan Mei",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1304": {
+      "name": "Aventurine",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1305": {
+      "name": "Dr. Ratio",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1306": {
+      "name": "Sparkle",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1307": {
+      "name": "Black Swan",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1308": {
+      "name": "Acheron",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1309": {
+      "name": "Robin",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1310": {
+      "name": "Firefly",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1312": {
+      "name": "Misha",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1313": {
+      "name": "Sunday",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1314": {
+      "name": "Jade",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1315": {
+      "name": "Boothill",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1317": {
+      "name": "Rappa",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1321": {
+      "name": "The Dahlia",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1401": {
+      "name": "The Herta",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1402": {
+      "name": "Aglaea",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1403": {
+      "name": "Tribbie",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1404": {
+      "name": "Mydei",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1405": {
+      "name": "Anaxa",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1406": {
+      "name": "Cipher",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1407": {
+      "name": "Castorice",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1408": {
+      "name": "Phainon",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1409": {
+      "name": "Hyacine",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1410": {
+      "name": "Hysilens",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1412": {
+      "name": "Cerydra",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1413": {
+      "name": "Evernight",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1414": {
+      "name": "Dan Heng • Permansor Terrae",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1415": {
+      "name": "Cyrene",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1501": {
+      "name": "Sparxie",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1502": {
+      "name": "Yao Guang",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1503": {
+      "name": "Pearl",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1504": {
+      "name": "Ashveil",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1505": {
+      "name": "Evanescia",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1506": {
+      "name": "Silver Wolf LV.999",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1507": {
+      "name": "Mortenax Blade",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1508": {
+      "name": "Rin Tohsaka",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1509": {
+      "name": "Gilgamesh",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1510": {
+      "name": "Himeko • Nova",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1511": {
+      "name": "Aeon ★ Aha",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1512": {
+      "name": "Robin • Summeretto",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1513": {
+      "name": "Aventurine • Waveflair",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "8001": {
+      "name": "Trailblazer",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "8002": {
+      "name": "Trailblazer",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "8003": {
+      "name": "Trailblazer",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "8004": {
+      "name": "Trailblazer",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "8005": {
+      "name": "Trailblazer",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "8006": {
+      "name": "Trailblazer",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "8007": {
+      "name": "Trailblazer",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "8008": {
+      "name": "Trailblazer",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "8009": {
+      "name": "Trailblazer",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "8010": {
+      "name": "Trailblazer",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "20000": {
+      "name": "Arrows",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20001": {
+      "name": "Cornucopia",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20002": {
+      "name": "Collapsing Sky",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20003": {
+      "name": "Amber",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20004": {
+      "name": "Void",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20005": {
+      "name": "Chorus",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20006": {
+      "name": "Data Bank",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20007": {
+      "name": "Darting Arrow",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20008": {
+      "name": "Fine Fruit",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20009": {
+      "name": "Shattered Home",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20010": {
+      "name": "Defense",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20011": {
+      "name": "Loop",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20012": {
+      "name": "Meshing Cogs",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20013": {
+      "name": "Passkey",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20014": {
+      "name": "Adversarial",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20015": {
+      "name": "Multiplication",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20016": {
+      "name": "Mutual Demise",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20017": {
+      "name": "Pioneering",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20018": {
+      "name": "Hidden Shadow",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20019": {
+      "name": "Mediation",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20020": {
+      "name": "Sagacity",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20021": {
+      "name": "Shadowburn",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20022": {
+      "name": "Reminiscence",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20023": {
+      "name": "Sneering",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "20024": {
+      "name": "Lingering Tear",
+      "rank_type": "3",
+      "item_type": "Light Cone"
+    },
+    "21000": {
+      "name": "Post-Op Conversation",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21001": {
+      "name": "Good Night and Sleep Well",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21002": {
+      "name": "Day One of My New Life",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21003": {
+      "name": "Only Silence Remains",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21004": {
+      "name": "Memories of the Past",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21005": {
+      "name": "The Moles Welcome You",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21006": {
+      "name": "The Birth of the Self",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21007": {
+      "name": "Shared Feeling",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21008": {
+      "name": "Eyes of the Prey",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21009": {
+      "name": "Landau's Choice",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21010": {
+      "name": "Swordplay",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21011": {
+      "name": "Planetary Rendezvous",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21012": {
+      "name": "A Secret Vow",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21013": {
+      "name": "Make the World Clamor",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21014": {
+      "name": "Perfect Timing",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21015": {
+      "name": "Resolution Shines As Pearls of Sweat",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21016": {
+      "name": "Trend of the Universal Market",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21017": {
+      "name": "Subscribe for More!",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21018": {
+      "name": "Dance! Dance! Dance!",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21019": {
+      "name": "Under the Blue Sky",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21020": {
+      "name": "Geniuses' Repose",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21021": {
+      "name": "Quid Pro Quo",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21022": {
+      "name": "Fermata",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21023": {
+      "name": "We Are Wildfire",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21024": {
+      "name": "River Flows in Spring",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21025": {
+      "name": "Past and Future",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21026": {
+      "name": "Woof! Walk Time!",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21027": {
+      "name": "The Seriousness of Breakfast",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21028": {
+      "name": "Warmth Shortens Cold Nights",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21029": {
+      "name": "We Will Meet Again",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21030": {
+      "name": "This Is Me!",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21031": {
+      "name": "Return to Darkness",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21032": {
+      "name": "Carve the Moon, Weave the Clouds",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21033": {
+      "name": "Nowhere to Run",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21034": {
+      "name": "Today Is Another Peaceful Day",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21035": {
+      "name": "What Is Real?",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21036": {
+      "name": "Dreamville Adventure",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21037": {
+      "name": "Final Victor",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21038": {
+      "name": "Flames Afar",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21039": {
+      "name": "Destiny's Threads Forewoven",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21040": {
+      "name": "The Day The Cosmos Fell",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21041": {
+      "name": "It's Showtime",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21042": {
+      "name": "Indelible Promise",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21043": {
+      "name": "Concert for Two",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21044": {
+      "name": "Boundless Choreo",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21045": {
+      "name": "After the Charmony Fall",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21046": {
+      "name": "Poised to Bloom",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21047": {
+      "name": "Shadowed by Night",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21048": {
+      "name": "Dream's Montage",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21050": {
+      "name": "Victory In a Blink",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21051": {
+      "name": "Geniuses' Greetings",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21052": {
+      "name": "Sweat Now, Cry Less",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21053": {
+      "name": "Journey, Forever Peaceful",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21054": {
+      "name": "The Story's Next Page",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21055": {
+      "name": "Unto Tomorrow's Morrow",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21056": {
+      "name": "In Pursuit of the Wind",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21057": {
+      "name": "The Flower Remembers",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21058": {
+      "name": "A Trail of Bygone Blood",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21060": {
+      "name": "A Dream Scented in Wheat",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21061": {
+      "name": "Holiday Thermae Escapade",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21062": {
+      "name": "See You at the End",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21064": {
+      "name": "Mushy Shroomy's Adventures",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21065": {
+      "name": "Today's Good Luck",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "21066": {
+      "name": "A Little Getaway",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "22000": {
+      "name": "Before the Tutorial Mission Starts",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "22001": {
+      "name": "Hey, Over Here",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "22002": {
+      "name": "For Tomorrow's Journey",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "22003": {
+      "name": "Ninja Record: Sound Hunt",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "22004": {
+      "name": "The Great Cosmic Enterprise",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "22005": {
+      "name": "The Forever Victual",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "22006": {
+      "name": "Fly Into a Pink Tomorrow",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "22007": {
+      "name": "Tomorrow, Together",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "22008": {
+      "name": "Race to the Horizon",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "22009": {
+      "name": "See You at the World's End!",
+      "rank_type": "4",
+      "item_type": "Light Cone"
+    },
+    "23000": {
+      "name": "Night on the Milky Way",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23001": {
+      "name": "In the Night",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23002": {
+      "name": "Something Irreplaceable",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23003": {
+      "name": "But the Battle Isn't Over",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23004": {
+      "name": "In the Name of the World",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23005": {
+      "name": "Moment of Victory",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23006": {
+      "name": "Patience Is All You Need",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23007": {
+      "name": "Incessant Rain",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23008": {
+      "name": "Echoes of the Coffin",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23009": {
+      "name": "The Unreachable Side",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23010": {
+      "name": "Before Dawn",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23011": {
+      "name": "She Already Shut Her Eyes",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23012": {
+      "name": "Sleep Like the Dead",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23013": {
+      "name": "Time Waits for No One",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23014": {
+      "name": "I Shall Be My Own Sword",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23015": {
+      "name": "Brighter Than the Sun",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23016": {
+      "name": "Worrisome, Blissful",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23017": {
+      "name": "Night of Fright",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23018": {
+      "name": "An Instant Before A Gaze",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23019": {
+      "name": "Past Self in Mirror",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23020": {
+      "name": "Baptism of Pure Thought",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23021": {
+      "name": "Earthly Escapade",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23022": {
+      "name": "Reforged Remembrance",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23023": {
+      "name": "Inherently Unjust Destiny",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23024": {
+      "name": "Along the Passing Shore",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23025": {
+      "name": "Whereabouts Should Dreams Rest",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23026": {
+      "name": "Flowing Nightglow",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23027": {
+      "name": "Sailing Towards a Second Life",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23028": {
+      "name": "Yet Hope Is Priceless",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23029": {
+      "name": "Those Many Springs",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23030": {
+      "name": "Dance at Sunset",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23031": {
+      "name": "I Venture Forth to Hunt",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23032": {
+      "name": "Scent Alone Stays True",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23033": {
+      "name": "Ninjutsu Inscription: Dazzling Evilbreaker",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23034": {
+      "name": "A Grounded Ascent",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23035": {
+      "name": "Long Road Leads Home",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23036": {
+      "name": "Time Woven Into Gold",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23037": {
+      "name": "Into the Unreachable Veil",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23038": {
+      "name": "If Time Were a Flower",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23039": {
+      "name": "Flame of Blood, Blaze My Path",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23040": {
+      "name": "Make Farewells More Beautiful",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23041": {
+      "name": "Life Should Be Cast to Flames",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23042": {
+      "name": "Long May Rainbows Adorn the Sky",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23043": {
+      "name": "Lies Dance on the Breeze",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23044": {
+      "name": "Thus Burns the Dawn",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23045": {
+      "name": "A Thankless Coronation",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23046": {
+      "name": "The Hell Where Ideals Burn",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23047": {
+      "name": "Why Does the Ocean Sing",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23048": {
+      "name": "Epoch Etched in Golden Blood",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23049": {
+      "name": "To Evernight's Stars",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23050": {
+      "name": "Never Forget Her Flame",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23051": {
+      "name": "Though Worlds Apart",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23052": {
+      "name": "This Love, Forever",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23053": {
+      "name": "Dazzled by a Flowery World",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23054": {
+      "name": "When She Decided to See",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23055": {
+      "name": "Colors for Tomorrow",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23056": {
+      "name": "The Finale of a Lie",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23057": {
+      "name": "Welcome to the Cosmic City",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23058": {
+      "name": "Until the Flowers Bloom Again",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23059": {
+      "name": "Reforged in Hellfire",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23060": {
+      "name": "A Star That Lights the Night",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23061": {
+      "name": "Flickering Stars",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23062": {
+      "name": "I Am As You Behold",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23063": {
+      "name": "Rise and Sing",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23064": {
+      "name": "Summer Rides the Surf",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23065": {
+      "name": "Upon the First Echo of \"Aha\"",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "24000": {
+      "name": "On the Fall of an Aeon",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "24001": {
+      "name": "Cruising in the Stellar Sea",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "24002": {
+      "name": "Texture of Memories",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "24003": {
+      "name": "Solitary Healing",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "24004": {
+      "name": "Eternal Calculus",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "24005": {
+      "name": "Memory's Curtain Never Falls",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "24006": {
+      "name": "Elation Brimming With Blessings",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    }
+  }
+}

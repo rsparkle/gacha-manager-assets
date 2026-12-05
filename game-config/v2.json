@@ -536,7 +536,7 @@
           ]
         },
         "is_version_duration_confirmed": true,
-        "livestream_date": null,
+        "livestream_date": "2026-11-20",
         "special_phases": []
       },
       {
@@ -606,7 +606,7 @@
     "livestream": {
       "is_predictable": false,
       "schedule": "hoyo",
-      "time": "18:30"
+      "time": "19:30"
     },
     "character_trailer": {
       "time": "12:00",
@@ -883,11 +883,19 @@
         "deadline": null
       },
       {
-        "code": "NIKKISEASTORYBOOK",
+        "code": "BIRTHDAYWISHESFORNIKKI",
         "deadline": null
       },
       {
-        "code": "BIRTHDAYWISHESFORNIKKI",
+        "code": "BELLSRINGFORNIKKISBDAY",
+        "deadline": null
+      },
+      {
+        "code": "BIRTHDAYCAKEFORNIKKI",
+        "deadline": null
+      },
+      {
+        "code": "ABIRTHDAYSONGFORNIKKI",
         "deadline": null
       }
     ],
@@ -987,7 +995,7 @@
         "version": "3.0",
         "version_start": "2026-11-27",
         "version_duration": 40,
-        "second_phase_offset": 0,
+        "second_phase_offset": -1,
         "phase_characters": {
           "1": [],
           "2": []

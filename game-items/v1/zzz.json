@@ -1,0 +1,1075 @@
+{
+  "game": "zzz",
+  "items": {
+    "1011": {
+      "name": "Anby",
+      "rank_type": "3",
+      "item_type": "Agents"
+    },
+    "1021": {
+      "name": "Nekomata",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1031": {
+      "name": "Nicole",
+      "rank_type": "3",
+      "item_type": "Agents"
+    },
+    "1041": {
+      "name": "Soldier 11",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1051": {
+      "name": "Yidhari",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1061": {
+      "name": "Corin",
+      "rank_type": "3",
+      "item_type": "Agents"
+    },
+    "1071": {
+      "name": "Caesar",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1081": {
+      "name": "Billy",
+      "rank_type": "3",
+      "item_type": "Agents"
+    },
+    "1091": {
+      "name": "Miyabi",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1101": {
+      "name": "Koleda",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1111": {
+      "name": "Anton",
+      "rank_type": "3",
+      "item_type": "Agents"
+    },
+    "1121": {
+      "name": "Ben",
+      "rank_type": "3",
+      "item_type": "Agents"
+    },
+    "1131": {
+      "name": "Soukaku",
+      "rank_type": "3",
+      "item_type": "Agents"
+    },
+    "1141": {
+      "name": "Lycaon",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1151": {
+      "name": "Lucy",
+      "rank_type": "3",
+      "item_type": "Agents"
+    },
+    "1161": {
+      "name": "Lighter",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1171": {
+      "name": "Burnice",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1181": {
+      "name": "Grace",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1191": {
+      "name": "Ellen",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1201": {
+      "name": "Harumasa",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1211": {
+      "name": "Rina",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1221": {
+      "name": "Yanagi",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1241": {
+      "name": "Zhu Yuan",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1251": {
+      "name": "Qingyi",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1261": {
+      "name": "Jane",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1271": {
+      "name": "Seth",
+      "rank_type": "3",
+      "item_type": "Agents"
+    },
+    "1281": {
+      "name": "Piper",
+      "rank_type": "3",
+      "item_type": "Agents"
+    },
+    "1291": {
+      "name": "Hugo",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1301": {
+      "name": "Orphie & Magus",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1311": {
+      "name": "Astra Yao",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1321": {
+      "name": "Evelyn",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1331": {
+      "name": "Vivian",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1341": {
+      "name": "Zhao",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1351": {
+      "name": "Pulchra",
+      "rank_type": "3",
+      "item_type": "Agents"
+    },
+    "1361": {
+      "name": "Trigger",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1371": {
+      "name": "Yixuan",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1381": {
+      "name": "Soldier 0 - Anby",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1391": {
+      "name": "Ju Fufu",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1401": {
+      "name": "Alice",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1411": {
+      "name": "Yuzuha",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1421": {
+      "name": "Pan Yinhu",
+      "rank_type": "3",
+      "item_type": "Agents"
+    },
+    "1431": {
+      "name": "Ye Shunguang",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1441": {
+      "name": "Manato",
+      "rank_type": "3",
+      "item_type": "Agents"
+    },
+    "1451": {
+      "name": "Lucia",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1461": {
+      "name": "Seed",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1471": {
+      "name": "Banyue",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1481": {
+      "name": "Dialyn",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1491": {
+      "name": "Sunna",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1501": {
+      "name": "Aria",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1511": {
+      "name": "Nangong Yu",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1521": {
+      "name": "Cissia",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1531": {
+      "name": "Starlight - Billy",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1541": {
+      "name": "Promeia",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1551": {
+      "name": "Pyrois",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1561": {
+      "name": "Velina",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1571": {
+      "name": "Norma",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1581": {
+      "name": "Remielle",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1591": {
+      "name": "Sigrid",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1601": {
+      "name": "Sunbringer",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1611": {
+      "name": "Claret",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1621": {
+      "name": "Roxy",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1631": {
+      "name": "Severian",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1641": {
+      "name": "Phoenix",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1651": {
+      "name": "Kafka",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "1661": {
+      "name": "Robin",
+      "rank_type": "4",
+      "item_type": "Agents"
+    },
+    "12001": {
+      "name": "[Lunar] Pleniluna",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "12002": {
+      "name": "[Lunar] Decrescent",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "12003": {
+      "name": "[Lunar] Noviluna",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "12004": {
+      "name": "[Reverb] Mark I",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "12005": {
+      "name": "[Reverb] Mark II",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "12006": {
+      "name": "[Reverb] Mark III",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "12007": {
+      "name": "[Vortex] Revolver",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "12008": {
+      "name": "[Vortex] Arrow",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "12009": {
+      "name": "[Vortex] Hatchet",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "12010": {
+      "name": "[Magnetic Storm] Alpha",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "12011": {
+      "name": "[Magnetic Storm] Bravo",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "12012": {
+      "name": "[Magnetic Storm] Charlie",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "12013": {
+      "name": "[Identity] Base",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "12014": {
+      "name": "[Identity] Inflection",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "12015": {
+      "name": "[Cinder] Cobalt",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "12016": {
+      "name": "[Lunar] Semiluna",
+      "rank_type": "2",
+      "item_type": "W-Engines"
+    },
+    "13001": {
+      "name": "Street Superstar",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13002": {
+      "name": "Slice of Time",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13003": {
+      "name": "Rainforest Gourmet",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13004": {
+      "name": "Starlight Engine",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13005": {
+      "name": "Steam Oven",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13006": {
+      "name": "Precious Fossilized Core",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13007": {
+      "name": "Original Transmorpher",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13008": {
+      "name": "Weeping Gemini",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13009": {
+      "name": "Electro-Lip Gloss",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13010": {
+      "name": "Bunny Band",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13011": {
+      "name": "Spring Embrace",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13012": {
+      "name": "Puzzle Sphere",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13013": {
+      "name": "Gilded Blossom",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13014": {
+      "name": "Radiowave Journey",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13015": {
+      "name": "Marcato Desire",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13016": {
+      "name": "Reel Projector",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13017": {
+      "name": "Catty Luck",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13018": {
+      "name": "Boisterous Echoes",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13019": {
+      "name": "Cauldron of Clarity",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13020": {
+      "name": "The Simmering Pot",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13021": {
+      "name": "Bloodmarrow Coffer",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13022": {
+      "name": "Candlelit Scheme",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13101": {
+      "name": "Demara Battery Mark II",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13103": {
+      "name": "The Vault",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13106": {
+      "name": "Housekeeper",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13108": {
+      "name": "Starlight Engine Replica",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13111": {
+      "name": "Drill Rig - Red Axis",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13112": {
+      "name": "Big Cylinder",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13113": {
+      "name": "Bashful Demon",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13115": {
+      "name": "Kaboom the Cannon",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13127": {
+      "name": "Peacekeeper - Specialized",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13128": {
+      "name": "Roaring Ride",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13135": {
+      "name": "Box Cutter",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13142": {
+      "name": "Tremor Trigram Vessel",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "13144": {
+      "name": "Grill O'Wisp",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "14001": {
+      "name": "Cannon Rotor",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "14002": {
+      "name": "Unfettered Game Ball",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "14003": {
+      "name": "Six Shooter",
+      "rank_type": "3",
+      "item_type": "W-Engines"
+    },
+    "14102": {
+      "name": "Steel Cushion",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14104": {
+      "name": "The Brimstone",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14105": {
+      "name": "Kraken's Cradle",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14107": {
+      "name": "Tusks of Fury",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14109": {
+      "name": "Hailstorm Shrine",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14110": {
+      "name": "Hellfire Gears",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14114": {
+      "name": "The Restrained",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14116": {
+      "name": "Blazing Laurel",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14117": {
+      "name": "Flamemaker Shaker",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14118": {
+      "name": "Fusion Compiler",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14119": {
+      "name": "Deep Sea Visitor",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14120": {
+      "name": "Zanshin Herb Case",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14121": {
+      "name": "Weeping Cradle",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14122": {
+      "name": "Timeweaver",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14124": {
+      "name": "Riot Suppressor Mark VI",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14125": {
+      "name": "Ice-Jade Teapot",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14126": {
+      "name": "Sharpened Stinger",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14129": {
+      "name": "Myriad Eclipse",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14130": {
+      "name": "Bellicose Blaze",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14131": {
+      "name": "Elegant Vanity",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14132": {
+      "name": "Heartstring Nocturne",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14133": {
+      "name": "Flight of Fancy",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14134": {
+      "name": "Half-Sugar Bunny",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14136": {
+      "name": "Spectral Gaze",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14137": {
+      "name": "Qingming Birdcage",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14138": {
+      "name": "Severed Innocence",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14139": {
+      "name": "Roaring Fur-nace",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14140": {
+      "name": "Practiced Perfection",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14141": {
+      "name": "Metanukimorphosis",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14143": {
+      "name": "Cloudcleave Radiance",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14145": {
+      "name": "Dreamlit Hearth",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14146": {
+      "name": "Cordis Germina",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14147": {
+      "name": "Wrathful Vajra",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14148": {
+      "name": "Yesterday Calls",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14149": {
+      "name": "Thoughtbop",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14150": {
+      "name": "Angel in the Shell",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14151": {
+      "name": "Neon Fantasies",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14152": {
+      "name": "Serpentine Seeker",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14153": {
+      "name": "Starlight Rider Faceplate",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14154": {
+      "name": "Frostfall Sickle",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14155": {
+      "name": "Sol Exuvia",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14156": {
+      "name": "Joyau Dore",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14157": {
+      "name": "Chief Sidekick",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14158": {
+      "name": "Ode of Resurrected Wings",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14159": {
+      "name": "Knight's Extolment",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14160": {
+      "name": "Dragonfire Mirage",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14161": {
+      "name": "Crimson Thirst",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14162": {
+      "name": "Crimson Moon Casket",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14163": {
+      "name": "Incarcerating Grip",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14164": {
+      "name": "Plume of Rebirth",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14165": {
+      "name": "Requiem Araneae",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "14166": {
+      "name": "Iridescent Starsong",
+      "rank_type": "4",
+      "item_type": "W-Engines"
+    },
+    "53001": {
+      "name": "Penguinboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53002": {
+      "name": "Luckyboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53003": {
+      "name": "Exploreboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53004": {
+      "name": "Sumoboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53005": {
+      "name": "Paperboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53006": {
+      "name": "Bagboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53007": {
+      "name": "Cryboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53008": {
+      "name": "Avocaboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53009": {
+      "name": "Boollseye",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53010": {
+      "name": "Electroboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53011": {
+      "name": "Magnetiboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53012": {
+      "name": "Booressure",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53013": {
+      "name": "Baddieboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53014": {
+      "name": "Overtimeboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53015": {
+      "name": "Brawlerboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53016": {
+      "name": "Excaliboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53017": {
+      "name": "Knightboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53019": {
+      "name": "Bild N. Boolok",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "53021": {
+      "name": "Booltergeist",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "54001": {
+      "name": "Sharkboo",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54002": {
+      "name": "Safety",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54003": {
+      "name": "Devilboo",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    },
+    "54004": {
+      "name": "Butler",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54005": {
+      "name": "Amillion",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54006": {
+      "name": "Rocketboo",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54008": {
+      "name": "Plugboo",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54009": {
+      "name": "Resonaboo",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54010": {
+      "name": "Biggest Fan",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54011": {
+      "name": "Red Moccus",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54012": {
+      "name": "Officer Cui",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54013": {
+      "name": "Bangvolver",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54014": {
+      "name": "Agent Gulliver",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54015": {
+      "name": "Snap",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54016": {
+      "name": "Robin",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54017": {
+      "name": "Belion",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54018": {
+      "name": "Miss Esme",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54019": {
+      "name": "Mercury",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54020": {
+      "name": "Birkblick",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54021": {
+      "name": "Sprout",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54022": {
+      "name": "Ultra Jake",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54023": {
+      "name": "Ariel",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54024": {
+      "name": "Sleepwalkerboo",
+      "rank_type": "4",
+      "item_type": "Bangboo"
+    },
+    "54025": {
+      "name": "Pom-Pom",
+      "rank_type": "3",
+      "item_type": "Bangboo"
+    }
+  }
+}
