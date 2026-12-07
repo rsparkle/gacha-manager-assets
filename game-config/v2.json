@@ -8,27 +8,33 @@
     "active_codes": [
       {
         "code": "THEWORLDSHELOVES",
-        "deadline": "2026-12-07T04:00:00.000Z"
+        "deadline": "2026-12-07T04:00:00.000Z",
+        "servers": []
       },
       {
         "code": "CRYOARCHONAFS",
-        "deadline": "2026-12-07T04:00:00.000Z"
+        "deadline": "2026-12-07T04:00:00.000Z",
+        "servers": []
       },
       {
         "code": "THEHEADMAID",
-        "deadline": "2026-12-07T04:00:00.000Z"
+        "deadline": "2026-12-07T04:00:00.000Z",
+        "servers": []
       },
       {
         "code": "PJ2KEBRAYSRM",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       },
       {
         "code": "POYMANSXF877",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       },
       {
         "code": "BDDXLL2RKD9S",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       }
     ],
     "patches": [
@@ -213,19 +219,23 @@
     "active_codes": [
       {
         "code": "AHABLESSYOU",
-        "deadline": "2026-10-31T15:59:00.000Z"
+        "deadline": "2026-10-31T15:59:00.000Z",
+        "servers": []
       },
       {
         "code": "NEVERGONNAMAKE",
-        "deadline": "2026-10-31T15:59:00.000Z"
+        "deadline": "2026-10-31T15:59:00.000Z",
+        "servers": []
       },
       {
         "code": "NEVERGONNAGIVE",
-        "deadline": "2026-10-31T15:59:00.000Z"
+        "deadline": "2026-10-31T15:59:00.000Z",
+        "servers": []
       },
       {
         "code": "7B4VU9SSYEVT",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       }
     ],
     "patches": [
@@ -430,27 +440,40 @@
     "active_codes": [
       {
         "code": "SUNCHASER",
-        "deadline": "2026-11-22T15:59:00.000Z"
+        "deadline": "2026-11-22T15:59:00.000Z",
+        "servers": []
       },
       {
         "code": "ZZZHSRCOLLAB",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       },
       {
         "code": "ZZZ34SUNBRINGER",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       },
       {
         "code": "INKSHIFT34",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       },
       {
         "code": "HOLLOWRUN34",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       },
       {
         "code": "LEVELUP34",
-        "deadline": null
+        "deadline": null,
+        "servers": []
+      },
+      {
+        "code": "SUNBRINGERCOMBAT34",
+        "deadline": null,
+        "servers": [
+          "America"
+        ]
       }
     ],
     "patches": [
@@ -656,19 +679,23 @@
     "active_codes": [
       {
         "code": "INVALIDNUMBER",
-        "deadline": "2026-11-02T07:59:00.000Z"
+        "deadline": "2026-11-02T07:59:00.000Z",
+        "servers": []
       },
       {
         "code": "HIOLDFRIEND",
-        "deadline": "2026-11-02T07:59:00.000Z"
+        "deadline": "2026-11-02T07:59:00.000Z",
+        "servers": []
       },
       {
         "code": "EXENORESPONSE",
-        "deadline": "2026-11-02T07:59:00.000Z"
+        "deadline": "2026-11-02T07:59:00.000Z",
+        "servers": []
       },
       {
         "code": "CALLELYMS",
-        "deadline": "2026-12-01T07:59:00.000Z"
+        "deadline": "2026-12-01T07:59:00.000Z",
+        "servers": []
       }
     ],
     "patches": [
@@ -868,35 +895,43 @@
     "active_codes": [
       {
         "code": "INFINITYNIKKI3.0FULLSPEED",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       },
       {
         "code": "INFINITYNIKKI3.0LIGHT&DARK",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       },
       {
         "code": "INFINITYNIKKI3.0THISISART",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       },
       {
         "code": "TWOYEARSONANEWSTART",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       },
       {
         "code": "BIRTHDAYWISHESFORNIKKI",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       },
       {
         "code": "BELLSRINGFORNIKKISBDAY",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       },
       {
         "code": "BIRTHDAYCAKEFORNIKKI",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       },
       {
         "code": "ABIRTHDAYSONGFORNIKKI",
-        "deadline": null
+        "deadline": null,
+        "servers": []
       }
     ],
     "patches": [
