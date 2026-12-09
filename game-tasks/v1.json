@@ -498,6 +498,18 @@
           "endDate": "patchEnd",
           "endTime": "dailyReset"
         }
+      },
+      {
+        "id": "nte-web-event",
+        "label": "ETD-6's Mysterious Screen",
+        "type": "Event",
+        "reset": {
+          "kind": "window",
+          "startDate": "2026-12-09",
+          "endDate": "patchEnd",
+          "startTime": "11:00@global",
+          "endTime": "maintenanceStart"
+        }
       }
     ]
   },
