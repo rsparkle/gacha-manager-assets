@@ -400,7 +400,7 @@
       "anchor": "livestream",
       "time": "12:00",
       "week_start_rule": false,
-      "distance": -3,
+      "distance": 1,
       "same_day": false,
       "confirmed": false
     },
