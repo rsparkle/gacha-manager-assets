@@ -68,7 +68,12 @@
         },
         "is_version_duration_confirmed": true,
         "livestream_date": null,
-        "special_phases": []
+        "special_phases": [],
+        "overrides": {
+          "livestream": {
+            "date": "2026-06-18"
+          }
+        }
       },
       {
         "version": "7.0",
@@ -99,7 +104,12 @@
         },
         "is_version_duration_confirmed": true,
         "livestream_date": null,
-        "special_phases": []
+        "special_phases": [],
+        "overrides": {
+          "livestream": {
+            "date": "2026-09-12"
+          }
+        }
       },
       {
         "version": "7.2",
@@ -236,6 +246,16 @@
         "code": "7B4VU9SSYEVT",
         "deadline": null,
         "servers": []
+      },
+      {
+        "code": "REDVELVETFR1",
+        "deadline": null,
+        "servers": []
+      },
+      {
+        "code": "2026HYFXOXO",
+        "deadline": null,
+        "servers": []
       }
     ],
     "patches": [
@@ -325,7 +345,12 @@
         },
         "is_version_duration_confirmed": true,
         "livestream_date": null,
-        "special_phases": []
+        "special_phases": [],
+        "overrides": {
+          "livestream": {
+            "date": "2026-09-20"
+          }
+        }
       },
       {
         "version": "4.7",
@@ -359,7 +384,12 @@
         "special_phases": []
       },
       {
-        "version": "5.0"
+        "version": "5.0",
+        "overrides": {
+          "drip": {
+            "distance": 1
+          }
+        }
       }
     ],
     "has_uid_pattern": true,
@@ -402,7 +432,7 @@
       "week_start_rule": false,
       "distance": 1,
       "same_day": false,
-      "confirmed": false
+      "confirmed": true
     },
     "servers": {
       "America": {
@@ -509,7 +539,12 @@
         },
         "is_version_duration_confirmed": true,
         "livestream_date": null,
-        "special_phases": []
+        "special_phases": [],
+        "overrides": {
+          "livestream": {
+            "date": "2026-06-06"
+          }
+        }
       },
       {
         "version": "3.1",
@@ -578,7 +613,12 @@
         },
         "is_version_duration_confirmed": true,
         "livestream_date": null,
-        "special_phases": []
+        "special_phases": [],
+        "overrides": {
+          "livestream": {
+            "date": "2026-11-20T10:30:00.000Z"
+          }
+        }
       },
       {
         "version": "3.5",
@@ -595,7 +635,12 @@
         },
         "is_version_duration_confirmed": false,
         "livestream_date": null,
-        "special_phases": []
+        "special_phases": [],
+        "overrides": {
+          "livestream": {
+            "is_predictable": false
+          }
+        }
       },
       {
         "version": "3.6"
@@ -731,7 +776,12 @@
         },
         "is_version_duration_confirmed": true,
         "livestream_date": "2026-06-27",
-        "special_phases": []
+        "special_phases": [],
+        "overrides": {
+          "livestream": {
+            "date": "2026-05-23"
+          }
+        }
       },
       {
         "version": "1.2",
@@ -748,7 +798,12 @@
         },
         "is_version_duration_confirmed": true,
         "livestream_date": "2026-08-08",
-        "special_phases": []
+        "special_phases": [],
+        "overrides": {
+          "livestream": {
+            "date": "2026-06-27"
+          }
+        }
       },
       {
         "version": "1.3",
@@ -765,7 +820,12 @@
         },
         "is_version_duration_confirmed": true,
         "livestream_date": null,
-        "special_phases": []
+        "special_phases": [],
+        "overrides": {
+          "livestream": {
+            "date": "2026-08-08"
+          }
+        }
       },
       {
         "version": "1.4",
@@ -985,7 +1045,12 @@
         },
         "is_version_duration_confirmed": true,
         "livestream_date": null,
-        "special_phases": []
+        "special_phases": [],
+        "overrides": {
+          "livestream": {
+            "date": "2026-07-12"
+          }
+        }
       },
       {
         "version": "2.9",
@@ -1037,7 +1102,18 @@
         },
         "is_version_duration_confirmed": false,
         "livestream_date": null,
-        "special_phases": []
+        "special_phases": [],
+        "overrides": {
+          "livestream": {
+            "date": "2026-11-22"
+          },
+          "maintenance": {
+            "first_phase": {
+              "start": "01:30",
+              "duration": "09:30"
+            }
+          }
+        }
       },
       {
         "version": "3.1",

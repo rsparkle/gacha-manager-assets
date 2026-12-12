@@ -236,6 +236,16 @@
         "code": "7B4VU9SSYEVT",
         "deadline": null,
         "servers": []
+      },
+      {
+        "code": "REDVELVETFR1",
+        "deadline": null,
+        "servers": []
+      },
+      {
+        "code": "2026HYFXOXO",
+        "deadline": null,
+        "servers": []
       }
     ],
     "patches": [
@@ -402,7 +412,7 @@
       "week_start_rule": false,
       "distance": 1,
       "same_day": false,
-      "confirmed": false
+      "confirmed": true
     },
     "servers": {
       "America": {
