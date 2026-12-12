@@ -381,7 +381,13 @@
         },
         "is_version_duration_confirmed": true,
         "livestream_date": null,
-        "special_phases": []
+        "special_phases": [],
+        "overrides": {
+          "drip": {
+            "distance": 1,
+            "same_day": true
+          }
+        }
       },
       {
         "version": "5.0",
@@ -389,11 +395,6 @@
           "1": [
             "Firefly • Afterflare"
           ]
-        },
-        "overrides": {
-          "drip": {
-            "distance": 1
-          }
         }
       }
     ],
