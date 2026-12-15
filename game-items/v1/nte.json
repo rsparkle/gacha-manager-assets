@@ -4,67 +4,80 @@
     "1003": {
       "name": "Sakiri",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "11-07"
     },
     "1004": {
       "name": "Lacrimosa",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "06-26"
     },
     "1008": {
       "name": "Skia",
       "rank_type": "4",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "01-10"
     },
     "1010": {
       "name": "Nanally",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "08-20"
     },
     "1019": {
       "name": "Mint",
       "rank_type": "4",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "06-01"
     },
     "1020": {
       "name": "Haniel",
       "rank_type": "4",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "03-27"
     },
     "1021": {
       "name": "Edgar",
       "rank_type": "4",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "10-07"
     },
     "1023": {
       "name": "Baicang",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "11-23"
     },
     "1025": {
       "name": "Hathor",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "08-29"
     },
     "1033": {
       "name": "Adler",
       "rank_type": "4",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "09-25"
     },
     "1036": {
       "name": "Zankou",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "11-13"
     },
     "1039": {
       "name": "Fadia",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "10-31"
     },
     "1042": {
       "name": "Blackbird",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "01-20"
     },
     "1046": {
       "name": "Zero",
@@ -79,72 +92,74 @@
     "1052": {
       "name": "Hotori",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "12-20"
     },
     "1054": {
       "name": "Daffodill",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "01-19"
     },
     "1055": {
       "name": "Jiuyuan",
       "rank_type": "5",
-      "item_type": "character"
-    },
-    "1056": {
-      "name": "Lacrimosa",
-      "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "07-24"
     },
     "1057": {
       "name": "Akane Rin",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "05-27"
     },
     "1070": {
       "name": "Aurelia",
       "rank_type": "4",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "03-09"
     },
     "1071": {
       "name": "Chaos",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "01-01"
     },
     "1072": {
       "name": "Linko",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "02-14"
     },
     "1073": {
       "name": "Chiz",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "02-28"
     },
     "1074": {
       "name": "Exe",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "12-09"
     },
     "1075": {
       "name": "Iroi",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "12-21"
     },
     "1076": {
       "name": "Shinku",
       "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "08-13"
     },
     "1090": {
       "name": "Elyms",
       "rank_type": "5",
-      "item_type": "character"
-    },
-    "1091": {
-      "name": "Lacrimosa",
-      "rank_type": "5",
-      "item_type": "character"
+      "item_type": "character",
+      "birthday": "09-03"
     },
     "fork_appliance": {
       "name": "\"Real Music\"",

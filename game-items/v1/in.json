@@ -1,0 +1,16 @@
+{
+  "game": "in",
+  "items": {
+    "nikki": {
+      "name": "Nikki",
+      "item_type": "Character",
+      "birthday": "12-06",
+      "icon": "games/infinity_nikki_icon.webp"
+    },
+    "momo": {
+      "name": "Momo",
+      "item_type": "Character",
+      "birthday": "07-25"
+    }
+  }
+}

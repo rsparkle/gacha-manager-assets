@@ -1,0 +1,472 @@
+{
+  "game": "sp",
+  "items": {
+    "1003": {
+      "name": "Firtho",
+      "rank_type": "4",
+      "item_type": "Character",
+      "birthday": "09-03"
+    },
+    "1004": {
+      "name": "Alf",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1005": {
+      "name": "Grimm",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1006": {
+      "name": "Lorin",
+      "rank_type": "4",
+      "item_type": "Character",
+      "birthday": "09-29"
+    },
+    "1007": {
+      "name": "Argos",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1008": {
+      "name": "Bentham",
+      "rank_type": "4",
+      "item_type": "Character",
+      "birthday": "11-05"
+    },
+    "1009": {
+      "name": "Captain Kaboom",
+      "rank_type": "4",
+      "item_type": "Character",
+      "birthday": "07-23"
+    },
+    "1010": {
+      "name": "Skink",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1011": {
+      "name": "Cordelia",
+      "rank_type": "4",
+      "item_type": "Character",
+      "birthday": "06-10"
+    },
+    "1013": {
+      "name": "Susan",
+      "rank_type": "4",
+      "item_type": "Character",
+      "birthday": "06-27"
+    },
+    "1014": {
+      "name": "Feys",
+      "rank_type": "4",
+      "item_type": "Character"
+    },
+    "1016": {
+      "name": "Gucia",
+      "rank_type": "4",
+      "item_type": "Character",
+      "birthday": "02-12"
+    },
+    "1501": {
+      "name": "Cinderella",
+      "rank_type": "5",
+      "item_type": "Character",
+      "birthday": "02-20"
+    },
+    "1502": {
+      "name": "Gratia",
+      "rank_type": "5",
+      "item_type": "Character",
+      "birthday": "03-26"
+    },
+    "1503": {
+      "name": "Rex",
+      "rank_type": "5",
+      "item_type": "Character",
+      "birthday": "08-23"
+    },
+    "1504": {
+      "name": "Red Rose",
+      "rank_type": "5",
+      "item_type": "Character",
+      "birthday": "03-05"
+    },
+    "1505": {
+      "name": "Cynthia II",
+      "rank_type": "5",
+      "item_type": "Character",
+      "birthday": "01-01"
+    },
+    "1507": {
+      "name": "Morgane",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1509": {
+      "name": "Tinsley",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "12031001": {
+      "name": "The Coin Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12031002": {
+      "name": "The Bellowing Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12031003": {
+      "name": "The Unsung Merit Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12032001": {
+      "name": "The Richness Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12032002": {
+      "name": "The Pincers Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12032003": {
+      "name": "The Sealed Fortune Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12033001": {
+      "name": "The Aberrant Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12033002": {
+      "name": "The Furious Speed Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12033003": {
+      "name": "The Tailbreak Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12034001": {
+      "name": "The Protection Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12034002": {
+      "name": "The Soft Songs Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12034003": {
+      "name": "The Shadowed Cult Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12035001": {
+      "name": "The Bullet Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12035002": {
+      "name": "The Blade Wind Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12035003": {
+      "name": "The Cannon Fire Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12036001": {
+      "name": "The Fatuity Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12036002": {
+      "name": "The Rich Fragrance Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12036003": {
+      "name": "The Treasure Casket Mystery",
+      "rank_type": "3",
+      "item_type": "Motive"
+    },
+    "12041001": {
+      "name": "The Curiosity Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12041002": {
+      "name": "The Lucidity Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12041003": {
+      "name": "The Lucidity Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12041005": {
+      "name": "The Stolen Silver Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12041007": {
+      "name": "The Ordinary Day Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12041008": {
+      "name": "The Withering Violets Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12041009": {
+      "name": "The Hunted Hunter Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12042001": {
+      "name": "The Heart Rate Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12042002": {
+      "name": "The Formalism Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12042003": {
+      "name": "The Wild Ones Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12042004": {
+      "name": "The Resurrection Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12042005": {
+      "name": "The Silent Rain Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12042006": {
+      "name": "The Entwined Fates Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12042008": {
+      "name": "The Remembered Figure Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12042009": {
+      "name": "The Conjuring Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12043001": {
+      "name": "The Office Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12043002": {
+      "name": "The Mechanical Creations Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12043003": {
+      "name": "The Undying Flesh Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12043004": {
+      "name": "The Toiling Bees Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12043005": {
+      "name": "The Scaled Sojourner Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12043007": {
+      "name": "The Buried Coffin Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12044001": {
+      "name": "The Prosperity Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12044002": {
+      "name": "The Adolescence Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12044003": {
+      "name": "The Bygone Saint Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12044005": {
+      "name": "The Wingbeats Among Towers Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12044006": {
+      "name": "The Rite of Awakening Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12044008": {
+      "name": "The Burned to Cinders Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12045001": {
+      "name": "The Ivory Tower Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12045002": {
+      "name": "The Would-Be Adult Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12045003": {
+      "name": "The Fine Stitches Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12045004": {
+      "name": "The Empty Armour Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12045005": {
+      "name": "The Mind Palace Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12045006": {
+      "name": "The Seven Virtues Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12045007": {
+      "name": "The Evermore Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12046001": {
+      "name": "The Duplicity Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12046002": {
+      "name": "The Flashbulb Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12046003": {
+      "name": "The Festival Drinks Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12046004": {
+      "name": "The Clever Tricks Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12046005": {
+      "name": "The Soulless Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12046008": {
+      "name": "The Hunting Eye Mystery",
+      "rank_type": "4",
+      "item_type": "Motive"
+    },
+    "12051001": {
+      "name": "The Doppelganger Mystery",
+      "rank_type": "5",
+      "item_type": "Motive"
+    },
+    "12051002": {
+      "name": "The Ordinance Mystery",
+      "rank_type": "5",
+      "item_type": "Motive"
+    },
+    "12051003": {
+      "name": "The Peter Pan Mystery",
+      "rank_type": "5",
+      "item_type": "Motive"
+    },
+    "12052001": {
+      "name": "The Chivalry Mystery",
+      "rank_type": "5",
+      "item_type": "Motive"
+    },
+    "12052002": {
+      "name": "The Cinderella Mystery",
+      "rank_type": "5",
+      "item_type": "Motive"
+    },
+    "12053001": {
+      "name": "The Burning Stone Mystery",
+      "rank_type": "5",
+      "item_type": "Motive"
+    },
+    "12053002": {
+      "name": "The Little Red Riding Hood Mystery",
+      "rank_type": "5",
+      "item_type": "Motive"
+    },
+    "12053003": {
+      "name": "The Unrecognised Gear Mystery",
+      "rank_type": "5",
+      "item_type": "Motive"
+    },
+    "12054001": {
+      "name": "The Little Mermaid Mystery",
+      "rank_type": "5",
+      "item_type": "Motive"
+    },
+    "12055001": {
+      "name": "The Bloodbath Mystery",
+      "rank_type": "5",
+      "item_type": "Motive"
+    },
+    "12055002": {
+      "name": "The Love and Death Mystery",
+      "rank_type": "5",
+      "item_type": "Motive"
+    },
+    "12055003": {
+      "name": "The Snow White Mystery",
+      "rank_type": "5",
+      "item_type": "Motive"
+    },
+    "12056001": {
+      "name": "The Daydream Mystery",
+      "rank_type": "5",
+      "item_type": "Motive"
+    },
+    "12056002": {
+      "name": "The Sleeping Beauty Mystery",
+      "rank_type": "5",
+      "item_type": "Motive"
+    }
+  }
+}

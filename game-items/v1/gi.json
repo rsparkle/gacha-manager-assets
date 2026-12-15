@@ -1284,12 +1284,14 @@
     "10000002": {
       "name": "Kamisato Ayaka",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "09-28"
     },
     "10000003": {
       "name": "Jean",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "03-14"
     },
     "10000005": {
       "name": "Traveler",
@@ -1299,7 +1301,8 @@
     "10000006": {
       "name": "Lisa",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "06-09"
     },
     "10000007": {
       "name": "Traveler",
@@ -1309,597 +1312,716 @@
     "10000014": {
       "name": "Barbara",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "07-05"
     },
     "10000015": {
       "name": "Kaeya",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "11-30"
     },
     "10000016": {
       "name": "Diluc",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "04-30"
     },
     "10000020": {
       "name": "Razor",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "09-09"
     },
     "10000021": {
       "name": "Amber",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "08-10"
     },
     "10000022": {
       "name": "Venti",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "06-16"
     },
     "10000023": {
       "name": "Xiangling",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "11-02"
     },
     "10000024": {
       "name": "Beidou",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "02-14"
     },
     "10000025": {
       "name": "Xingqiu",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "10-09"
     },
     "10000026": {
       "name": "Xiao",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "04-17"
     },
     "10000027": {
       "name": "Ningguang",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "08-26"
     },
     "10000029": {
       "name": "Klee",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "07-27"
     },
     "10000030": {
       "name": "Zhongli",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "12-31"
     },
     "10000031": {
       "name": "Fischl",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "05-27"
     },
     "10000032": {
       "name": "Bennett",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "02-29"
     },
     "10000033": {
       "name": "Tartaglia",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "07-20"
     },
     "10000034": {
       "name": "Noelle",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "03-21"
     },
     "10000035": {
       "name": "Qiqi",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "03-03"
     },
     "10000036": {
       "name": "Chongyun",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "09-07"
     },
     "10000037": {
       "name": "Ganyu",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "12-02"
     },
     "10000038": {
       "name": "Albedo",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "09-13"
     },
     "10000039": {
       "name": "Diona",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "01-18"
     },
     "10000041": {
       "name": "Mona",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "08-31"
     },
     "10000042": {
       "name": "Keqing",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "11-20"
     },
     "10000043": {
       "name": "Sucrose",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "11-26"
     },
     "10000044": {
       "name": "Xinyan",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "10-16"
     },
     "10000045": {
       "name": "Rosaria",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "01-24"
     },
     "10000046": {
       "name": "Hu Tao",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "07-15"
     },
     "10000047": {
       "name": "Kaedehara Kazuha",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "10-29"
     },
     "10000048": {
       "name": "Yanfei",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "07-28"
     },
     "10000049": {
       "name": "Yoimiya",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "06-21"
     },
     "10000050": {
       "name": "Thoma",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "01-09"
     },
     "10000051": {
       "name": "Eula",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "10-25"
     },
     "10000052": {
       "name": "Raiden Shogun",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "06-26"
     },
     "10000053": {
       "name": "Sayu",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "10-19"
     },
     "10000054": {
       "name": "Sangonomiya Kokomi",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "02-22"
     },
     "10000055": {
       "name": "Gorou",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "05-18"
     },
     "10000056": {
       "name": "Kujou Sara",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "07-14"
     },
     "10000057": {
       "name": "Arataki Itto",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "06-01"
     },
     "10000058": {
       "name": "Yae Miko",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "06-27"
     },
     "10000059": {
       "name": "Shikanoin Heizou",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "07-24"
     },
     "10000060": {
       "name": "Yelan",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "04-20"
     },
     "10000061": {
       "name": "Kirara",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "01-22"
     },
     "10000062": {
       "name": "Aloy",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "04-04"
     },
     "10000063": {
       "name": "Shenhe",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "03-10"
     },
     "10000064": {
       "name": "Yun Jin",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "05-21"
     },
     "10000065": {
       "name": "Kuki Shinobu",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "07-27"
     },
     "10000066": {
       "name": "Kamisato Ayato",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "03-26"
     },
     "10000067": {
       "name": "Collei",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "05-08"
     },
     "10000068": {
       "name": "Dori",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "12-21"
     },
     "10000069": {
       "name": "Tighnari",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "12-29"
     },
     "10000070": {
       "name": "Nilou",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "12-03"
     },
     "10000071": {
       "name": "Cyno",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "06-23"
     },
     "10000072": {
       "name": "Candace",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "05-03"
     },
     "10000073": {
       "name": "Nahida",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "10-27"
     },
     "10000074": {
       "name": "Layla",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "12-19"
     },
     "10000075": {
       "name": "Wanderer",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "01-03"
     },
     "10000076": {
       "name": "Faruzan",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "08-20"
     },
     "10000077": {
       "name": "Yaoyao",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "03-06"
     },
     "10000078": {
       "name": "Alhaitham",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "02-11"
     },
     "10000079": {
       "name": "Dehya",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "04-07"
     },
     "10000080": {
       "name": "Mika",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "08-11"
     },
     "10000081": {
       "name": "Kaveh",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "07-09"
     },
     "10000082": {
       "name": "Baizhu",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "04-25"
     },
     "10000083": {
       "name": "Lynette",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "02-02"
     },
     "10000084": {
       "name": "Lyney",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "02-02"
     },
     "10000085": {
       "name": "Freminet",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "09-24"
     },
     "10000086": {
       "name": "Wriothesley",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "11-23"
     },
     "10000087": {
       "name": "Neuvillette",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "12-18"
     },
     "10000088": {
       "name": "Charlotte",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "04-10"
     },
     "10000089": {
       "name": "Furina",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "10-13"
     },
     "10000090": {
       "name": "Chevreuse",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "01-10"
     },
     "10000091": {
       "name": "Navia",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "08-16"
     },
     "10000092": {
       "name": "Gaming",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "12-22"
     },
     "10000093": {
       "name": "Xianyun",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "04-11"
     },
     "10000094": {
       "name": "Chiori",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "08-17"
     },
     "10000095": {
       "name": "Sigewinne",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "03-30"
     },
     "10000096": {
       "name": "Arlecchino",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "08-22"
     },
     "10000097": {
       "name": "Sethos",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "05-31"
     },
     "10000098": {
       "name": "Clorinde",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "09-20"
     },
     "10000099": {
       "name": "Emilie",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "09-22"
     },
     "10000100": {
       "name": "Kachina",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "04-22"
     },
     "10000101": {
       "name": "Kinich",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "11-11"
     },
     "10000102": {
       "name": "Mualani",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "08-03"
     },
     "10000103": {
       "name": "Xilonen",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "03-13"
     },
     "10000104": {
       "name": "Chasca",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "12-10"
     },
     "10000105": {
       "name": "Ororon",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "10-14"
     },
     "10000106": {
       "name": "Mavuika",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "08-28"
     },
     "10000107": {
       "name": "Citlali",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "01-20"
     },
     "10000108": {
       "name": "Lan Yan",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "01-06"
     },
     "10000109": {
       "name": "Yumemizuki Mizuki",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "03-16"
     },
     "10000110": {
       "name": "Iansan",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "08-08"
     },
     "10000111": {
       "name": "Varesa",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "11-15"
     },
     "10000112": {
       "name": "Escoffier",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "06-08"
     },
     "10000113": {
       "name": "Ifa",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "03-23"
     },
     "10000114": {
       "name": "Skirk",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "11-05"
     },
     "10000115": {
       "name": "Dahlia",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "05-25"
     },
     "10000116": {
       "name": "Ineffa",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "04-02"
     },
     "10000119": {
       "name": "Lauma",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "03-01"
     },
     "10000120": {
       "name": "Flins",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "10-31"
     },
     "10000121": {
       "name": "Aino",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "09-21"
     },
     "10000122": {
       "name": "Nefer",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "05-09"
     },
     "10000123": {
       "name": "Durin",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "03-14"
     },
     "10000124": {
       "name": "Jahoda",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "01-05"
     },
     "10000125": {
       "name": "Columbina",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "01-14"
     },
     "10000126": {
       "name": "Zibai",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "05-15"
     },
     "10000127": {
       "name": "Illuga",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "12-23"
     },
     "10000128": {
       "name": "Varka",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "02-17"
     },
     "10000129": {
       "name": "Lohen",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "04-03"
     },
     "10000130": {
       "name": "Linnea",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "05-23"
     },
     "10000131": {
       "name": "Nicole",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "09-29"
     },
     "10000132": {
       "name": "Prune",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "11-20"
     },
     "10000133": {
       "name": "Sandrone",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "01-13"
     },
     "10000136": {
       "name": "Mitya",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "02-08"
     },
     "10000137": {
       "name": "Valeriy",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "03-24"
     },
     "10000140": {
       "name": "Vodyanitsa",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "03-29"
     },
     "10000143": {
       "name": "Vesna",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "02-04"
     },
     "10000148": {
       "name": "Alyosha",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "02-09"
     },
     "10000150": {
       "name": "Odette",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "02-20"
     }
   }
 }

@@ -4,182 +4,218 @@
     "1011": {
       "name": "Anby",
       "rank_type": "3",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "02-20"
     },
     "1021": {
       "name": "Nekomata",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "07-30"
     },
     "1031": {
       "name": "Nicole",
       "rank_type": "3",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "11-11"
     },
     "1041": {
       "name": "Soldier 11",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "03-21"
     },
     "1051": {
       "name": "Yidhari",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "03-19"
     },
     "1061": {
       "name": "Corin",
       "rank_type": "3",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "06-02"
     },
     "1071": {
       "name": "Caesar",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "03-16"
     },
     "1081": {
       "name": "Billy",
       "rank_type": "3",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "11-25"
     },
     "1091": {
       "name": "Miyabi",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "06-19"
     },
     "1101": {
       "name": "Koleda",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "08-10"
     },
     "1111": {
       "name": "Anton",
       "rank_type": "3",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "05-02"
     },
     "1121": {
       "name": "Ben",
       "rank_type": "3",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "12-23"
     },
     "1131": {
       "name": "Soukaku",
       "rank_type": "3",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "01-23"
     },
     "1141": {
       "name": "Lycaon",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "10-04"
     },
     "1151": {
       "name": "Lucy",
       "rank_type": "3",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "08-14"
     },
     "1161": {
       "name": "Lighter",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "12-27"
     },
     "1171": {
       "name": "Burnice",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "05-23"
     },
     "1181": {
       "name": "Grace",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "04-14"
     },
     "1191": {
       "name": "Ellen",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "01-04"
     },
     "1201": {
       "name": "Harumasa",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "07-19"
     },
     "1211": {
       "name": "Rina",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "09-23"
     },
     "1221": {
       "name": "Yanagi",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "09-21"
     },
     "1241": {
       "name": "Zhu Yuan",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "09-01"
     },
     "1251": {
       "name": "Qingyi",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "01-01"
     },
     "1261": {
       "name": "Jane",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "02-16"
     },
     "1271": {
       "name": "Seth",
       "rank_type": "3",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "04-08"
     },
     "1281": {
       "name": "Piper",
       "rank_type": "3",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "10-21"
     },
     "1291": {
       "name": "Hugo",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "08-20"
     },
     "1301": {
       "name": "Orphie & Magus",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "11-03"
     },
     "1311": {
       "name": "Astra Yao",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "01-31"
     },
     "1321": {
       "name": "Evelyn",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "10-07"
     },
     "1331": {
       "name": "Vivian",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "04-10"
     },
     "1341": {
       "name": "Zhao",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "10-14"
     },
     "1351": {
       "name": "Pulchra",
       "rank_type": "3",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "06-19"
     },
     "1361": {
       "name": "Trigger",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "04-21"
     },
     "1371": {
       "name": "Yixuan",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "12-03"
     },
     "1381": {
       "name": "Soldier 0 - Anby",
@@ -189,72 +225,86 @@
     "1391": {
       "name": "Ju Fufu",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "01-06"
     },
     "1401": {
       "name": "Alice",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "08-30"
     },
     "1411": {
       "name": "Yuzuha",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "11-02"
     },
     "1421": {
       "name": "Pan Yinhu",
       "rank_type": "3",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "05-10"
     },
     "1431": {
       "name": "Ye Shunguang",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "01-20"
     },
     "1441": {
       "name": "Manato",
       "rank_type": "3",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "01-05"
     },
     "1451": {
       "name": "Lucia",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "03-17"
     },
     "1461": {
       "name": "Seed",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "11-22"
     },
     "1471": {
       "name": "Banyue",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "07-24"
     },
     "1481": {
       "name": "Dialyn",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "05-28"
     },
     "1491": {
       "name": "Sunna",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "07-18"
     },
     "1501": {
       "name": "Aria",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "06-07"
     },
     "1511": {
       "name": "Nangong Yu",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "09-29"
     },
     "1521": {
       "name": "Cissia",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "01-10"
     },
     "1531": {
       "name": "Starlight - Billy",
@@ -264,7 +314,8 @@
     "1541": {
       "name": "Promeia",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "12-23"
     },
     "1551": {
       "name": "Pyrois",
@@ -274,47 +325,56 @@
     "1561": {
       "name": "Velina",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "09-22"
     },
     "1571": {
       "name": "Norma",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "07-26"
     },
     "1581": {
       "name": "Remielle",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "03-14"
     },
     "1591": {
       "name": "Sigrid",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "04-23"
     },
     "1601": {
       "name": "Sunbringer",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "03-20"
     },
     "1611": {
       "name": "Claret",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "07-23"
     },
     "1621": {
       "name": "Roxy",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "12-29"
     },
     "1631": {
       "name": "Severian",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "12-31"
     },
     "1641": {
       "name": "Phoenix",
       "rank_type": "4",
-      "item_type": "Agents"
+      "item_type": "Agents",
+      "birthday": "10-31"
     },
     "1651": {
       "name": "Kafka",

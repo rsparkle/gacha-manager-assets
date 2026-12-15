@@ -46,9 +46,7 @@
         "reset": {
           "kind": "window",
           "startDate": "patchStart+7",
-          "endDate": "patchEnd-1",
-          "startTime": "dailyReset",
-          "endTime": "dailyReset"
+          "endDate": "patchEnd-1"
         }
       },
       {
@@ -641,6 +639,61 @@
           "startDate": "secondPhase",
           "endDate": "patchEnd",
           "endTime": "maintenanceStart"
+        }
+      }
+    ]
+  },
+  "Silver Palace": {
+    "tasks": [
+      {
+        "id": "sp-vitality",
+        "label": "Vitality",
+        "type": "Daily",
+        "reset": {
+          "kind": "daily"
+        }
+      },
+      {
+        "id": "sp-hilbert-hotel",
+        "label": "Hilbert's Hotel",
+        "type": "Weekly",
+        "reset": {
+          "kind": "weekly"
+        }
+      },
+      {
+        "id": "sp-thought-experiment",
+        "label": "Thought Experiment",
+        "type": "Endgame",
+        "reset": {
+          "kind": "interval",
+          "anchor": "2026-12-14",
+          "intervalDays": 14
+        },
+        "overrides": {
+          "2026-12-14": {
+            "days": 28
+          }
+        }
+      },
+      {
+        "id": "sp-side-event-1",
+        "label": "Handbook to Short Jaunts",
+        "type": "Event",
+        "reset": {
+          "kind": "window",
+          "startDate": "2026-12-31",
+          "endDate": "2027-01-17"
+        }
+      },
+      {
+        "id": "sp-side-event-2",
+        "label": "Daily Procurement",
+        "type": "Event",
+        "reset": {
+          "kind": "window",
+          "startDate": "2027-01-17",
+          "endDate": "2027-01-25"
         }
       }
     ]
