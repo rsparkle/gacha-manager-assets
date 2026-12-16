@@ -133,7 +133,20 @@
         "special_phases": []
       },
       {
-        "version": "7.4"
+        "version": "7.4",
+        "version_start": "2027-01-27",
+        "version_duration": 42,
+        "second_phase_offset": -1,
+        "phase_characters": {
+          "1": [],
+          "2": []
+        },
+        "is_version_duration_confirmed": false,
+        "livestream_date": null,
+        "special_phases": []
+      },
+      {
+        "version": "7.5"
       }
     ],
     "has_uid_pattern": true,

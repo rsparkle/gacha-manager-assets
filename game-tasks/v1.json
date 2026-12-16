@@ -50,50 +50,6 @@
         }
       },
       {
-        "id": "gi-main-event",
-        "label": "The Grand Defense: Defy the Unjust Judgment",
-        "type": "Event",
-        "reset": {
-          "kind": "window",
-          "startDate": "patchStart",
-          "endDate": "patchEnd",
-          "startTime": "maintenanceEnd",
-          "endTime": "maintenanceStart"
-        }
-      },
-      {
-        "id": "gi-side-event-1",
-        "label": "Stress Block Smashing Project",
-        "type": "Event",
-        "reset": {
-          "kind": "window",
-          "startDate": "2026-11-20",
-          "endDate": "2026-11-30"
-        }
-      },
-      {
-        "id": "gi-side-event-2",
-        "label": "Frames of Fierce Splendor",
-        "type": "Event",
-        "reset": {
-          "kind": "window",
-          "startDate": "2026-11-27",
-          "endDate": "2026-12-07"
-        }
-      },
-      {
-        "id": "gi-main-quest",
-        "label": "Main Quest",
-        "type": "Event",
-        "reset": {
-          "kind": "window",
-          "startDate": "patchStart",
-          "endDate": "patchEnd-1",
-          "startTime": "maintenanceEnd",
-          "endTime": "14:59@server"
-        }
-      },
-      {
         "id": "gi-exploration",
         "label": "Exploration Rewards",
         "type": "Event",
@@ -106,8 +62,48 @@
         }
       },
       {
-        "id": "gi-music",
-        "label": "Encounter: Interlude of the Long Journey",
+        "id": "gi-web-event",
+        "label": "Winter Nears Its End",
+        "type": "Event",
+        "reset": {
+          "kind": "window",
+          "startDate": "patchStart",
+          "endDate": "2026-12-29"
+        }
+      },
+      {
+        "id": "gi-side-event-1",
+        "label": "A Study in Divergence",
+        "type": "Event",
+        "reset": {
+          "kind": "window",
+          "startDate": "2026-12-18",
+          "endDate": "2026-12-28"
+        }
+      },
+      {
+        "id": "gi-main-event",
+        "label": "The Wind's Refrain, the Flower's Name",
+        "type": "Event",
+        "reset": {
+          "kind": "window",
+          "startDate": "2026-12-31",
+          "endDate": "2027-01-18"
+        }
+      },
+      {
+        "id": "gi-side-event-2",
+        "label": "Strategic Planning: Insightful Inquiry",
+        "type": "Event",
+        "reset": {
+          "kind": "window",
+          "startDate": "2027-01-08",
+          "endDate": "2027-01-18"
+        }
+      },
+      {
+        "id": "gi-main-quest",
+        "label": "Main Quest",
         "type": "Event",
         "reset": {
           "kind": "window",
@@ -125,7 +121,7 @@
           "kind": "window",
           "startDate": "patchStart",
           "endDate": "patchEnd-2",
-          "startTime": "dailyReset",
+          "startTime": "maintenanceEnd",
           "endTime": "dailyReset"
         }
       }
