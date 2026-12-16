@@ -27,11 +27,6 @@
         "servers": []
       },
       {
-        "code": "POYMANSXF877",
-        "deadline": null,
-        "servers": []
-      },
-      {
         "code": "BDDXLL2RKD9S",
         "deadline": null,
         "servers": []
@@ -1150,7 +1145,38 @@
     "color": "#FFD479",
     "monthlySub": "Luna's Grace",
     "redemption_codes_url": null,
-    "active_codes": [],
+    "active_codes": [
+      {
+        "code": "SILVERPALACE1214",
+        "deadline": null,
+        "servers": []
+      },
+      {
+        "code": "SP777",
+        "deadline": null,
+        "servers": []
+      },
+      {
+        "code": "SP888",
+        "deadline": null,
+        "servers": []
+      },
+      {
+        "code": "SP1214",
+        "deadline": null,
+        "servers": []
+      },
+      {
+        "code": "SILVERGIFT",
+        "deadline": null,
+        "servers": []
+      },
+      {
+        "code": "SILVERPALACESPB",
+        "deadline": null,
+        "servers": []
+      }
+    ],
     "patches": [
       {
         "version": "1.0",

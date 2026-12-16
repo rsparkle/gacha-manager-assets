@@ -466,6 +466,11 @@
       "rank_type": "4",
       "item_type": "Weapon"
     },
+    "12438": {
+      "name": "Blazing Lionfang",
+      "rank_type": "4",
+      "item_type": "Weapon"
+    },
     "12501": {
       "name": "Skyward Pride",
       "rank_type": "5",
@@ -523,6 +528,11 @@
     },
     "12516": {
       "name": "A Teaspoon of Transcendence",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
+    "12517": {
+      "name": "Torrents of Spring",
       "rank_type": "5",
       "item_type": "Weapon"
     },
@@ -1281,6 +1291,11 @@
       "rank_type": "5",
       "item_type": "Weapon"
     },
+    "15517": {
+      "name": "Silverdawn",
+      "rank_type": "5",
+      "item_type": "Weapon"
+    },
     "10000002": {
       "name": "Kamisato Ayaka",
       "rank_type": "5",
@@ -2011,11 +2026,23 @@
       "item_type": "Character",
       "birthday": "02-04"
     },
+    "10000147": {
+      "name": "Danica",
+      "rank_type": "5",
+      "item_type": "Character",
+      "birthday": "04-09"
+    },
     "10000148": {
       "name": "Alyosha",
       "rank_type": "4",
       "item_type": "Character",
       "birthday": "02-09"
+    },
+    "10000149": {
+      "name": "Anastasya",
+      "rank_type": "5",
+      "item_type": "Character",
+      "birthday": "12-22"
     },
     "10000150": {
       "name": "Odette",
