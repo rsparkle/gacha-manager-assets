@@ -1211,7 +1211,7 @@
     "process": "SilverPalaceClient-Win64-Shipping.exe",
     "color": "#FFD479",
     "monthlySub": "Luna's Grace",
-    "redemption_codes_url": null,
+    "redemption_codes_url": "https://silverpalace.elementagames.com/special/gift?code={code}",
     "active_codes": [
       {
         "code": "SILVERPALACE1214",
