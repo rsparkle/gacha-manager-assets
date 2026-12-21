@@ -258,16 +258,6 @@
         "code": "7B4VU9SSYEVT",
         "deadline": null,
         "servers": []
-      },
-      {
-        "code": "REDVELVETFR1",
-        "deadline": null,
-        "servers": []
-      },
-      {
-        "code": "2026HYFXOXO",
-        "deadline": null,
-        "servers": []
       }
     ],
     "patches": [
@@ -521,6 +511,11 @@
         "servers": [
           "America"
         ]
+      },
+      {
+        "code": "SUNBRINGERBANGBOO34",
+        "deadline": null,
+        "servers": []
       }
     ],
     "patches": [

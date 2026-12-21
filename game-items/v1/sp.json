@@ -15,7 +15,8 @@
     "1005": {
       "name": "Grimm",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "12-20"
     },
     "1006": {
       "name": "Lorin",
@@ -43,7 +44,8 @@
     "1010": {
       "name": "Skink",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "05-02"
     },
     "1011": {
       "name": "Cordelia",
@@ -60,7 +62,8 @@
     "1014": {
       "name": "Feys",
       "rank_type": "4",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "04-12"
     },
     "1016": {
       "name": "Gucia",
@@ -90,7 +93,7 @@
       "name": "Red Rose",
       "rank_type": "5",
       "item_type": "Character",
-      "birthday": "03-05"
+      "birthday": "02-20"
     },
     "1505": {
       "name": "Cynthia II",
@@ -106,7 +109,8 @@
     "1509": {
       "name": "Tinsley",
       "rank_type": "5",
-      "item_type": "Character"
+      "item_type": "Character",
+      "birthday": "12-31"
     },
     "12031001": {
       "name": "The Coin Mystery",
