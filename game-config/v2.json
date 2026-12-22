@@ -138,7 +138,9 @@
         "version_duration": 42,
         "second_phase_offset": -1,
         "phase_characters": {
-          "1": [],
+          "1": [
+            "Pingmo"
+          ],
           "2": []
         },
         "is_version_duration_confirmed": false,
