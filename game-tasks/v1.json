@@ -202,7 +202,7 @@
       },
       {
         "id": "hsr-main-event",
-        "label": "The Fluffy Movie: Overheated",
+        "label": "\"En-nah\" Arcadia Symphony",
         "type": "Event",
         "reset": {
           "kind": "window",
@@ -213,13 +213,12 @@
       },
       {
         "id": "hsr-side-event-1",
-        "label": "Interastral Peace Gala: Road to Fame",
+        "label": "Containment Starts With a Roll",
         "type": "Event",
         "reset": {
           "kind": "window",
-          "startDate": "patchStart",
-          "endDate": "patchEnd",
-          "startTime": "maintenanceEnd"
+          "startDate": "secondPhase",
+          "endDate": "patchEnd"
         }
       }
     ]
@@ -432,7 +431,7 @@
       },
       {
         "id": "nte-main-event",
-        "label": "City Logistics",
+        "label": "Shadows of the Past",
         "type": "Event",
         "reset": {
           "kind": "window",
@@ -442,7 +441,7 @@
       },
       {
         "id": "nte-side-event-1",
-        "label": "Hunter's Crucible",
+        "label": "Anomaly Rumble",
         "type": "Event",
         "reset": {
           "kind": "window",
@@ -452,57 +451,32 @@
       },
       {
         "id": "nte-side-event-2",
-        "label": "Full Tank Ahead",
+        "label": "Zero's Companion",
         "type": "Event",
         "reset": {
           "kind": "window",
-          "startDate": "2026-11-19",
+          "startDate": "2026-12-31",
           "endDate": "patchEnd"
         }
       },
       {
         "id": "nte-side-event-3",
-        "label": "Fishing Frenzy",
+        "label": "Dvořák Super Cup",
         "type": "Event",
         "reset": {
           "kind": "window",
-          "startDate": "2026-11-23",
-          "endDate": "patchEnd",
-          "startTime": "dailyReset"
+          "startDate": "2027-01-13",
+          "endDate": "patchEnd"
         }
       },
       {
         "id": "nte-side-event-4",
-        "label": "Tycoon's Deck",
+        "label": "Teatime Treasure Hunt",
         "type": "Event",
         "reset": {
           "kind": "window",
-          "startDate": "secondPhase",
-          "endDate": "patchEnd",
-          "startTime": "secondPhase"
-        }
-      },
-      {
-        "id": "nte-side-event-5",
-        "label": "Magic Lucky Flip",
-        "type": "Event",
-        "reset": {
-          "kind": "window",
-          "startDate": "2026-12-10",
-          "endDate": "patchEnd",
-          "endTime": "dailyReset"
-        }
-      },
-      {
-        "id": "nte-web-event",
-        "label": "ETD-6's Mysterious Screen",
-        "type": "Event",
-        "reset": {
-          "kind": "window",
-          "startDate": "2026-12-09",
-          "endDate": "patchEnd",
-          "startTime": "11:00@global",
-          "endTime": "maintenanceStart"
+          "startDate": "2027-01-21",
+          "endDate": "patchEnd"
         }
       }
     ]
