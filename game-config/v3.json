@@ -255,11 +255,6 @@
         "code": "4A5DU8BBHXT3",
         "deadline": "2026-12-13T15:59:00.000Z",
         "servers": []
-      },
-      {
-        "code": "7B4VU9SSYEVT",
-        "deadline": null,
-        "servers": []
       }
     ],
     "patches": [
@@ -374,7 +369,7 @@
       {
         "version": "4.8",
         "version_start": "2026-12-23",
-        "version_duration": 42,
+        "version_duration": 40,
         "second_phase_offset": 0,
         "phase_characters": {
           "1": [
@@ -395,7 +390,7 @@
       },
       {
         "version": "5.0",
-        "version_start": "2027-02-03",
+        "version_start": "2027-02-01",
         "version_duration": 42,
         "second_phase_offset": 0,
         "phase_characters": {
@@ -451,7 +446,7 @@
     "drip": {
       "anchor": "livestream",
       "time": "12:00",
-      "distance": 1,
+      "distance": -3,
       "same_day": false,
       "confirmed": true
     },
@@ -516,18 +511,6 @@
       },
       {
         "code": "LEVELUP34",
-        "deadline": null,
-        "servers": []
-      },
-      {
-        "code": "SUNBRINGERCOMBAT34",
-        "deadline": null,
-        "servers": [
-          "America"
-        ]
-      },
-      {
-        "code": "SUNBRINGERBANGBOO34",
         "deadline": null,
         "servers": []
       }

@@ -79,6 +79,11 @@
       "item_type": "character",
       "birthday": "01-20"
     },
+    "1044": {
+      "name": "Unknown item #1044",
+      "rank_type": "5",
+      "item_type": "character"
+    },
     "1046": {
       "name": "Zero",
       "rank_type": "5",
@@ -155,6 +160,11 @@
       "item_type": "character",
       "birthday": "08-13"
     },
+    "1078": {
+      "name": "Unknown item #1078",
+      "rank_type": "5",
+      "item_type": "character"
+    },
     "1090": {
       "name": "Elyms",
       "rank_type": "5",
@@ -229,6 +239,11 @@
     "fork_dustbin": {
       "name": "Dangerous Game",
       "rank_type": "3",
+      "item_type": "arc"
+    },
+    "fork_ellie": {
+      "name": "Unknown item #fork_ellie",
+      "rank_type": "5",
       "item_type": "arc"
     },
     "fork_elyms": {
@@ -313,6 +328,11 @@
     },
     "fork_NestBird": {
       "name": "Tears Beneath the Mask",
+      "rank_type": "5",
+      "item_type": "arc"
+    },
+    "fork_nitsa": {
+      "name": "Unknown item #fork_nitsa",
       "rank_type": "5",
       "item_type": "arc"
     },
