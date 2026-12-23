@@ -371,7 +371,7 @@
         "version": "5.0",
         "version_start": "2027-02-01",
         "version_duration": 42,
-        "second_phase_offset": 0,
+        "second_phase_offset": 2,
         "phase_characters": {
           "1": [
             "Firefly • Afterflare"
