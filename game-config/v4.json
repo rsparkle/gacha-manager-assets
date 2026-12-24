@@ -882,7 +882,7 @@
             "Ellie"
           ]
         },
-        "is_version_duration_confirmed": false,
+        "is_version_duration_confirmed": true,
         "livestream_date": null,
         "special_phases": []
       },
@@ -1120,7 +1120,7 @@
           "1": [],
           "2": []
         },
-        "is_version_duration_confirmed": false,
+        "is_version_duration_confirmed": true,
         "livestream_date": null,
         "special_phases": [],
         "overrides": {

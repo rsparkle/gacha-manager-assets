@@ -446,6 +446,16 @@
       "rank_type": "5",
       "item_type": "Character"
     },
+    "1514": {
+      "name": "Ellen",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
+    "1515": {
+      "name": "Astra Yao",
+      "rank_type": "5",
+      "item_type": "Character"
+    },
     "8001": {
       "name": "Trailblazer",
       "rank_type": "5",
@@ -1318,6 +1328,16 @@
     },
     "23065": {
       "name": "Upon the First Echo of \"Aha\"",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23066": {
+      "name": "No Shifts on Rainy Days",
+      "rank_type": "5",
+      "item_type": "Light Cone"
+    },
+    "23067": {
+      "name": "Shine Bright Like Her",
       "rank_type": "5",
       "item_type": "Light Cone"
     },
