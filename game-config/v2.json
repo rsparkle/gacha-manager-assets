@@ -191,7 +191,8 @@
       "time": "12:00",
       "distance": 5,
       "same_day": false,
-      "confirmed": false
+      "confirmed": false,
+      "versions_ahead": 1
     },
     "servers": {
       "America": {
@@ -374,7 +375,7 @@
           "2": []
         },
         "is_version_duration_confirmed": true,
-        "livestream_date": null,
+        "livestream_date": "2027-01-20",
         "special_phases": []
       },
       {
@@ -437,7 +438,8 @@
       "time": "12:00",
       "distance": -3,
       "same_day": false,
-      "confirmed": true
+      "confirmed": true,
+      "versions_ahead": 2
     },
     "servers": {
       "America": {
@@ -668,7 +670,8 @@
       "time": "11:00",
       "distance": 3,
       "same_day": true,
-      "confirmed": false
+      "confirmed": false,
+      "versions_ahead": 1
     },
     "servers": {
       "America": {
@@ -907,7 +910,8 @@
       "time": "11:00",
       "distance": 4,
       "same_day": false,
-      "confirmed": true
+      "confirmed": true,
+      "versions_ahead": 1
     },
     "servers": {
       "America": {
@@ -1274,7 +1278,8 @@
       "time": "11:00",
       "distance": -7,
       "same_day": false,
-      "confirmed": false
+      "confirmed": false,
+      "versions_ahead": 1
     },
     "servers": {
       "Americas": {
