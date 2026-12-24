@@ -245,6 +245,16 @@
         "code": "4A5DU8BBHXT3",
         "deadline": "2026-12-13T15:59:00.000Z",
         "servers": []
+      },
+      {
+        "code": "5A5VAMGNBAV3",
+        "deadline": null,
+        "servers": []
+      },
+      {
+        "code": "STARRAILZZZERO",
+        "deadline": null,
+        "servers": []
       }
     ],
     "patches": [
@@ -712,6 +722,11 @@
       {
         "code": "CALLELYMS",
         "deadline": "2026-12-01T07:59:00.000Z",
+        "servers": []
+      },
+      {
+        "code": "WINTERGIFTNTE",
+        "deadline": "2027-01-31T15:59:00.000Z",
         "servers": []
       }
     ],

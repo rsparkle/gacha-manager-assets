@@ -456,7 +456,8 @@
         "reset": {
           "kind": "window",
           "startDate": "2026-12-31",
-          "endDate": "patchEnd"
+          "endDate": "patchEnd",
+          "startTime": "dailyReset"
         }
       },
       {
