@@ -607,7 +607,7 @@
           ]
         },
         "is_version_duration_confirmed": true,
-        "livestream_date": null,
+        "livestream_date": "2026-12-30",
         "special_phases": []
       },
       {
@@ -657,7 +657,7 @@
       "scope": "server"
     },
     "livestream": {
-      "is_predictable": false,
+      "is_predictable": true,
       "schedule": "hoyo",
       "time": "19:30"
     },
