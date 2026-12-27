@@ -625,6 +625,14 @@
         }
       },
       {
+        "id": "sp-weekly-bosses",
+        "label": "Weekly Bosses",
+        "type": "Weekly",
+        "reset": {
+          "kind": "weekly"
+        }
+      },
+      {
         "id": "sp-hilbert-hotel",
         "label": "Hilbert's Hotel",
         "type": "Weekly",
