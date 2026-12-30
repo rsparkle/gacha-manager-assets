@@ -1350,6 +1350,14 @@
       "time": "12:00",
       "scope": "server"
     },
+    "event_start": {
+      "time": "04:00",
+      "scope": "server"
+    },
+    "event_end": {
+      "time": "03:59",
+      "scope": "server"
+    },
     "livestream": {
       "is_predictable": false,
       "time": "19:00"

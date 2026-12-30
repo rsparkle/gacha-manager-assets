@@ -1269,6 +1269,14 @@
       "time": "12:00",
       "scope": "server"
     },
+    "event_start": {
+      "time": "04:00",
+      "scope": "server"
+    },
+    "event_end": {
+      "time": "03:59",
+      "scope": "server"
+    },
     "livestream": {
       "is_predictable": false,
       "time": "19:00"
@@ -1311,14 +1319,6 @@
         ],
         "utc_offset": 8
       }
-    },
-    "event_start": {
-      "time": "00:00",
-      "scope": "global"
-    },
-    "event_end": {
-      "time": "00:00",
-      "scope": "global"
     }
   }
 }
