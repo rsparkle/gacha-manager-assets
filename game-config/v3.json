@@ -781,6 +781,11 @@
         "code": "WINTERGIFTNTE",
         "deadline": "2027-01-31T15:59:00.000Z",
         "servers": []
+      },
+      {
+        "code": "MIRTH",
+        "deadline": null,
+        "servers": []
       }
     ],
     "patches": [
