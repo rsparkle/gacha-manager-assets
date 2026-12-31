@@ -670,14 +670,6 @@
       "time": "12:00",
       "distance": 5
     },
-    "drip": {
-      "anchor": "patch",
-      "time": "11:00",
-      "distance": 3,
-      "same_day": true,
-      "confirmed": false,
-      "versions_ahead": 1
-    },
     "servers": {
       "America": {
         "uid_prefix": [
